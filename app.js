@@ -262,10 +262,16 @@
     el.editionSelect.value = dateStr;
     updateNavButtons();
 
-    // Update URL query cleanly without reload
+    // Keep root URL clean for the latest edition; use compact ?d= for older archives
     try {
       const url = new URL(window.location.href);
-      url.searchParams.set("date", dateStr);
+      const isLatest = state.mergedList.length > 0 && dateStr === state.mergedList[0].date;
+      url.searchParams.delete("date");
+      if (isLatest) {
+        url.searchParams.delete("d");
+      } else {
+        url.searchParams.set("d", dateStr);
+      }
       window.history.replaceState({}, "", url.toString());
     } catch (_) {}
 
@@ -832,7 +838,7 @@
     }
 
     const params = new URLSearchParams(window.location.search);
-    const requestedDate = params.get("date");
+    const requestedDate = params.get("d") || params.get("date");
     const target =
       requestedDate && state.mergedList.some((x) => x.date === requestedDate)
         ? requestedDate
