@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Daily Brief · 晨間深度簡報</title>
+  <meta
+    name="description"
+    content="每日台北時間 07:00 更新：台灣與國際重大新聞、金融市場脈動、社群熱議、AI 科技前沿、精選深度長文與重點議題深度解析。"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23171614'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8F5EF' font-family='serif' font-size='34' font-weight='700'%3E%E6%99%A8%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-top-rule">
+        <div class="masthead-meta">
+          <span class="edition-badge" id="edition-code">TAIPEI EDITION</span>
+          <span class="meta-sep" aria-hidden="true">|</span>
+          <span id="edition-full-date">載入中…</span>
+        </div>
+        <div class="masthead-controls">
+          <button type="button" class="btn btn-icon" id="font-size-btn" title="切換字級大小" aria-label="切換字級大小">
+            A+
+          </button>
+          <button type="button" class="btn btn-icon" id="theme-btn" title="切換深淺色閱讀模式" aria-label="切換深淺色閱讀模式">
+            深色
+          </button>
+          <button type="button" class="btn btn-primary" id="open-import-btn">
+            匯入 JSON
+          </button>
+        </div>
+      </div>
+
+      <div class="masthead-brand">
+        <div class="brand-title-group">
+          <span class="brand-kicker">MORNING DAILY BRIEF</span>
+          <h1 class="brand-title">晨間深度簡報</h1>
+          <p class="brand-subtitle">每日掌握重大政經新聞、社群脈動、AI 前沿動態與深度背景解析</p>
+        </div>
+
+        <div class="edition-picker-bar" aria-label="切換期數">
+          <button type="button" class="btn btn-icon" id="prev-edition-btn" title="上一期 (←)" aria-label="上一期">
+            ←
+          </button>
+          <div class="edition-select-wrap">
+            <select class="edition-select" id="edition-select" aria-label="選擇簡報期數">
+              <option value="">載入期數清單…</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-icon" id="next-edition-btn" title="下一期 (→)" aria-label="下一期">
+            →
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="章節導覽">
+    <div class="container sticky-nav-inner">
+      <div class="nav-links" id="section-nav-links">
+        <a class="nav-link active" href="#sec-news">重點新聞</a>
+        <a class="nav-link" href="#sec-social">社群熱議</a>
+        <a class="nav-link" href="#sec-ai">AI 動態</a>
+        <a class="nav-link" href="#sec-longform">深度長文</a>
+        <a class="nav-link" href="#sec-deepdive">重點解析</a>
+      </div>
+      <div class="nav-tools">
+        <span class="read-counter" id="read-counter">已讀 0 / 0</span>
+        <div class="search-box">
+          <input
+            type="search"
+            class="search-input"
+            id="search-input"
+            placeholder="篩選關鍵字 (/)"
+            aria-label="篩選本期簡報關鍵字"
+          />
+          <button type="button" class="search-clear" id="search-clear" aria-label="清除搜尋">×</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="main-content">
+    <div class="local-banner" id="local-banner" role="status">
+      <span>目前檢視的是透過「一鍵匯入 JSON」儲存在本機瀏覽器的期數，尚未寫入遠端 GitHub 儲存庫。</span>
+      <div class="modal-actions-right">
+        <button type="button" class="btn" id="download-current-json-btn">下載 JSON 檔</button>
+        <button type="button" class="btn" id="remove-local-edition-btn">刪除此本機期數</button>
+      </div>
+    </div>
+
+    <div class="state-panel" id="loading-panel">
+      <h2>正在載入晨間簡報…</h2>
+      <p>正在讀取最新期數資料。</p>
+    </div>
+
+    <div class="search-empty" id="search-empty">
+      找不到符合「<strong id="search-empty-term"></strong>」的內容，請嘗試其他關鍵字或清除篩選。
+    </div>
+
+    <div id="brief-root" hidden>
+      <!-- Key Metrics -->
+      <section aria-label="今日關鍵指標">
+        <div class="metrics-strip" id="metrics-strip"></div>
+      </section>
+
+      <!-- Section 1: Major News -->
+      <section class="brief-section section-news" id="sec-news">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-num">01</span>
+            <h2 class="section-title">重點與重大新聞</h2>
+          </div>
+          <span class="section-caption">頭條焦點與市場核心事件</span>
+        </div>
+        <div class="top-news-grid" id="top-news-grid"></div>
+      </section>
+
+      <!-- Section 2: Social Trends -->
+      <section class="brief-section section-social" id="sec-social">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-num">02</span>
+            <h2 class="section-title">社群網站熱門話題</h2>
+          </div>
+          <span class="section-caption">X · 微博熱搜 · 開發者社群</span>
+        </div>
+        <div class="grid-3" id="social-grid"></div>
+      </section>
+
+      <!-- Section 3: AI & Tech -->
+      <section class="brief-section section-ai" id="sec-ai">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-num">03</span>
+            <h2 class="section-title">AI 科技重大動態</h2>
+          </div>
+          <span class="section-caption">前沿模型 · 資安 · 產業治理</span>
+        </div>
+        <div class="grid-3" id="ai-grid"></div>
+      </section>
+
+      <!-- Section 4: Longform -->
+      <section class="brief-section section-longform" id="sec-longform">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-num">04</span>
+            <h2 class="section-title">精選深度長文推薦</h2>
+          </div>
+          <span class="section-caption">值得細讀的專題與分析</span>
+        </div>
+        <div class="grid-2" id="longform-grid"></div>
+      </section>
+
+      <!-- Section 5: Deep Dive -->
+      <section class="brief-section section-deepdive" id="sec-deepdive">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="section-num">05</span>
+            <h2 class="section-title">重點議題深度解析</h2>
+          </div>
+          <span class="section-caption">事件背景 · 官方與企業回應 · 深層影響</span>
+        </div>
+        <div class="deepdive-shell" id="deepdive-shell">
+          <div class="deepdive-tabs-bar">
+            <div class="deepdive-tabs" id="deepdive-tabs" role="tablist" aria-label="深度解析議題"></div>
+            <div class="deepdive-toolbar">
+              <button type="button" class="btn btn-ghost" id="deepdive-expand-btn" aria-pressed="false">
+                展開全部
+              </button>
+            </div>
+          </div>
+          <div id="deepdive-panels"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Morning Daily Brief</strong> · 每日台北時間 07:00 自動更新 · 快捷鍵：<kbd>←</kbd>/<kbd>→</kbd> 切換期數、<kbd>/</kbd> 搜尋
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="btn" id="copy-json-btn">複製本期 JSON</button>
+        <button type="button" class="btn" id="print-btn">列印本期</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- One-Click JSON Import Modal -->
+  <div class="modal-backdrop" id="import-modal" role="dialog" aria-modal="true" aria-labelledby="import-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 class="modal-title" id="import-modal-title">一鍵匯入簡報 JSON</h2>
+        <button type="button" class="btn btn-ghost" id="close-import-btn" aria-label="關閉視窗">✕</button>
+      </div>
+      <p class="modal-desc">
+        直接貼上每日晨報產出的 JSON（包含 <code>```json</code> 區塊標記也沒關係），驗證通過後將立即顯示並暫存於瀏覽器中。
+      </p>
+      <textarea
+        class="json-textarea"
+        id="import-textarea"
+        placeholder='貼上 { "date": "2026-12-04", ... } JSON 內容'
+        spellcheck="false"
+      ></textarea>
+      <div class="modal-feedback" id="import-feedback" role="alert"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="load-sample-btn">載入目前期數為範例</button>
+        <div class="modal-actions-right">
+          <button type="button" class="btn" id="cancel-import-btn">取消</button>
+          <button type="button" class="btn btn-primary" id="confirm-import-btn">驗證並匯入</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

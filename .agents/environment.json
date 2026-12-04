@@ -1,0 +1,3 @@
+{
+  "install": "python3 -m py_compile scripts/add_edition.py"
+}
