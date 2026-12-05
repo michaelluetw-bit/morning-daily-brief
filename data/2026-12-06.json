@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-06",
+  "shortLabel": "12/06 (日)",
+  "fullDate": "2026 年 12 月 6 日 · 星期日",
+  "metrics": [
+    {
+      "label": "比特幣 (BTC)",
+      "val": "$41,399",
+      "note": "週六單日重挫 13.8%、市值跌破 1 兆美元，後量子恐慌引爆兩日 70 億爆倉",
+      "tone": "red"
+    },
+    {
+      "label": "費城半導體 (SOX)",
+      "val": "9,362.48",
+      "note": "重挫 6.40%（-639.81 點），10/22 以來第 6 度單日跌逾 6%",
+      "tone": "amber"
+    },
+    {
+      "label": "台股加權指數",
+      "val": "40,963.46",
+      "note": "上個交易日收跌 1,079.63 點 (-2.56%)，台積電 2,260 元、台幣 32.94 元",
+      "tone": "blue"
+    },
+    {
+      "label": "輝達台灣查核營收",
+      "val": "$303 億",
+      "note": "重查台灣受管制產品出貨牽動單季約 9,696 億台幣營收，10-Q 延至 12/9",
+      "tone": "teal"
+    }
+  ],
+  "leadNews": {
+    "id": "20261206-lead",
+    "tag": "頭條焦點 · 密碼學與加密市場",
+    "title": "OpenAI 與 Anthropic 罕見聯合證實「AI 發現網路加密數學弱點」；比特幣週末閃崩至 4.14 萬美元、市值跌破 1 兆",
+    "body": "全球資安與加密資產市場過去 24 小時劇烈震盪。OpenAI 與 Anthropic 於美東時間週六（12 月 5 日）同步發表聯合聲明，證實兩家實驗室近期在測試未公開前沿 AI 模型時，分別獨立發現現行保護網際網路通訊的加密機制存在底層數學弱點，且正是美國國安局（NSA）本週稍早敦促加速轉向「後量子密碼學（PQC）」的關鍵原因。儘管兩家公司與美國國家標準暨技術研究院（NIST）皆強調漏洞不影響 PQC 標準且尚無立即公共威脅，仍觸發幣圈恐慌拋售。比特幣繼週五重挫 14.03% 收 45,358.29 美元後，週六盤中再瀉 13.8% 下探 41,399.77 美元（較去年 10 月高點回落約 67%），總市值跌破 1 兆美元；兩日累計逾 70 億美元期貨部位遭清算、美國現貨比特幣 ETF 單週淨流出 18 億美元。企業大戶 Strategy（持有 85.25 萬枚）帳面浮虧擴大至 256 億美元，日本 Metaplanet 修改政策允許分階段出售約 15% 持倉（約 6,600 枚），川普媒體集團（TMTG）亦為 2 億美元比特幣貸款補繳 2,500 萬美元保證金；同時 X Money 宣布網站已全面啟用後量子混合加密。",
+    "stats": [
+      {
+        "val": "41,399 美元",
+        "label": "比特幣週六盤中下探低點（市值跌破 1 兆美元）"
+      },
+      {
+        "val": "70 億美元",
+        "label": "兩日加密衍生品市場累計強制清算規模"
+      },
+      {
+        "val": "2027 上半年",
+        "label": "OpenAI 與 Anthropic 提前完成 PQC 遷移目標"
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+      },
+      {
+        "name": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/bitcoin-crash-quantum-fears-etf-outflows-strategy-treasuries"
+      },
+      {
+        "name": "Anthropic 官方聲明",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ]
+  },
+  "sideNews": [
+    {
+      "id": "20261206-news-2",
+      "tag": "台美半導體 · 輝達與台積電",
+      "title": "輝達重查台灣受管制產品出貨牽動單季 303 億美元營收；台積電正式澄清對美投資維持 2,650 億美元",
+      "body": "輝達（NVIDIA）於 12 月 4 日盤後向美國證管會（SEC）提交 Form 12b-25 季報延遲申報通知（寬限至 12 月 9 日），除了揭露內部控制存在「重大缺失」、董事會擴大調查執行長黃仁勳與員工私人關係及前業務主管普里（Jay Puri）與美超微銷售高層往來外，更明文正「重新評估部分在台灣的受管制產品出貨是否符合美國法規」。據輝達先前補充財報資料，截至 10 月 25 日止單季來自總部設於台灣客戶之營收約 303 億美元（約新台幣 9,696 億元、占總營收 26.2%），使台灣 AI 供應鏈合規風險備受矚目。受雙重利空衝擊，費城半導體指數週五重挫 6.40% 收 9,362.48 點，自 10 月 22 日以來已六度單日跌逾 6%。另一邊廂，針對美國總統川普在亞利桑那州五期廠動土典禮喊出對美投資升至 3,650 億甚至「湊整數到 4,000 億美元」，台積電向路透社正式澄清官方投資計畫仍維持 2,650 億美元，現場提及的千億美元屬 7 月法說會既定規劃；台積電 ADR 週五收跌 4.69% 報 358.41 美元。匯市方面，美元兌新台幣約 32.94 元、美元兌日圓報 160.70（1 日圓約兌 0.2057 台幣），台股上個交易日收跌 1,079.63 點報 40,963.46 點，外資賣超 412 億元、國家隊買超 302 億元護盤。",
+      "sources": [
+        {
+          "name": "經濟日報（輝達台灣營收）",
+          "url": "https://money.udn.com/money/story/123398/9922175"
+        },
+        {
+          "name": "經濟日報（12/6 財經大事）",
+          "url": "https://money.udn.com/money/story/5607/9922692"
+        },
+        {
+          "name": "MLQ.ai（台積電澄清）",
+          "url": "https://mlq.ai/news/tsmc-adds-100-billion-to-its-us-plans-as-trump-visits-arizona-site/"
+        },
+        {
+          "name": "TechBag（費半波動分析）",
+          "url": "https://www.thetechbag.com/blog/chip-shares-sixth-6-percent-fall-sox-36-percent-below-high"
+        }
+      ]
+    },
+    {
+      "id": "20261206-news-3",
+      "tag": "中東戰情與台海 · 地緣政治",
+      "title": "美軍 F-16 墜毀荷姆茲海峽外海由無人艇救起飛官；川普對 140 億美元對台軍售未給時間表、卓榮泰第 11 度不副署",
+      "body": "美軍中央司令部（CENTCOM）證實，一架美國空軍 F-16 戰機週五於阿曼外海、荷姆茲海峽附近墜毀，飛行員緊急彈射後由 Saronic Technologies 打造的無人水面載具（USV）成功救援。五角大廈官員週六向 CBS News 透露正調查是否屬「友軍誤擊」，但未排除伊朗防空飛彈擊落可能；伊朗軍方則稱美軍因系統故障誤擊自家戰機，並宣稱在海峽誘捕一艘美軍無人艇。在美中與台海議題上，美國總統川普 5 日赴加州雷根圖書館受訪時，面對媒體追問延宕逾半年的 140 億美元對台軍售案僅答「我們會做決定」，仍未給出時間表，使華府是否偏離「六項保證」的疑慮持續發酵；總統賴清德則在人權日紀念活動重申提升國防預算是台灣防衛責任而非挑釁。台灣內政方面，行政院長卓榮泰宣布對立法院三讀通過的「普發現金 2 萬元」特別條例行使任內第 11 度不副署權，指出已累計擋下逾 1 兆元違憲支出，並促請立法院儘速審過總預算以利農曆春節前發放政院版 1 萬元紅利。",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
+          "name": "Taipei Times（對台軍售）",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971"
+        },
+        {
+          "name": "中央社（不副署）",
+          "url": "https://www.cna.com.tw/news/aipl/202612050087.aspx"
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "id": "20261206-soc-1",
+      "tag": "X 社群熱議 · 加密恐慌與 X Money",
+      "title": "「AI 破解加密」恐慌洗版 X、X Money 緊急宣告啟用後量子加密；白宮貼文喊話「不向科技焦慮屈服」",
+      "body": "過去 24 小時 X 平台因比特幣失守 4.2 萬美元與 OpenAI/Anthropic 密碼學聯合聲明徹底沸騰。鏈上監測發現逾 4 億美元「沉睡超過十年的比特幣」在週四至週五罕見移動，在社群點燃「中本聰錢包遭破解」恐慌，迫使 OpenAI 首席研究長 Mark Chen 與研究團隊公開闢謠「並未證明 P = BQP」，比特幣核心開發者 Matt Corallo 亦緊急承諾於 2027 年 1 月底前草擬抗量子簽章升級提案。與此同時，馬斯克旗下支付服務 X Money（@XMoney）週六中午在 X 高調宣布網站已達成「後量子就緒（post-quantum ready）」，全面改採 TLS 1.3 與 X25519MLKEM768 混合金鑰交換以防範「先攔截、未來解密」風險；白宮官方帳號亦同步發文呼應川普演說稱「美國人不對新科技屈服於焦慮與恐慌，而是創造未來」，在社群引發熱烈轉發與對立討論。",
+      "sources": [
+        {
+          "name": "MLQ.ai（X Money 聲明）",
+          "url": "https://mlq.ai/news/x-money-says-its-site-now-uses-post-quantum-encryption/"
+        },
+        {
+          "name": "CEO Economy（幣圈社群反應）",
+          "url": "https://ceoeconomy.com/article/bitcoin-crash-quantum-fears-etf-outflows-strategy-treasuries"
+        }
+      ]
+    },
+    {
+      "id": "20261206-soc-2",
+      "tag": "微博熱搜 · 資本奇聞與暖冬反常",
+      "title": "「豆漿機龍頭九陽否認收購騰訊阿里」魔幻問答刷屏微博；「12 月壞回暖」兩岸衝上 30°C 同步引熱議",
+      "body": "週末中國社群出現令人啼笑皆非的財經熱搜。曾自 9 月底暴漲近 4 倍、近期連續四日重挫的小家電龍頭「九陽股份（002242.SZ）」，在深交所互動平台遭股民一本正經提問「是否計劃併購騰訊控股與阿里巴巴集團進行網路產業整合」，甚至有人追問「家用豆漿機是否將適配太空無重力環境並進駐空間站」，逼得九陽官方緊急澄清「不存在任何收購事宜、也沒有豆漿機上太空計劃」，荒誕對話在微博與各大財經社區瘋傳，被陸媒戲稱為「A 股版 GameStop 炒作奇觀」（而該公司控股股東早於 10 月高檔套現逾 3 億元人民幣）。另一邊廂，「#壞回暖來了#」亦因強聖嬰現象進入峰值持續登上熱搜——12 月 5 至 6 日中國江南與華南多地氣溫衝上 25 至 30°C，福州 6 日預期打破 12 月最晚 30°C 紀錄，台北今日亦上看 32°C 挑戰 12 月歷史極值，兩岸網友紛嘆「十二月像盛夏」。",
+      "sources": [
+        {
+          "name": "鳳凰網科技（九陽闢謠）",
+          "url": "https://tech.ifeng.com/c/8ybMCSySmbW"
+        },
+        {
+          "name": "快科技（豆漿機上太空熱議）",
+          "url": "https://news.mydrivers.com/1/1171/1171113.htm"
+        },
+        {
+          "name": "科技日報（壞回暖熱搜）",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622311.html"
+        },
+        {
+          "name": "Taipei Times（台北 32°C）",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868979"
+        }
+      ]
+    },
+    {
+      "id": "20261206-soc-3",
+      "tag": "GitHub 與開發者社群 · MCP 工具與資安",
+      "title": "OpenAI 開源 `mcpfs` 把 MCP 掛載為 Linux 檔案系統；ESLint 創作者拒全量重寫 Rust；偽造 MCP「MIOU」621 個分叉仍在 GitHub 存活",
+      "body": "GitHub 與 Hacker News 週末焦點高度集中在 AI 開發工具鏈架構與供應鏈資安。OpenAI 釋出的開源專案 `openai/mcpfs` 登上 Trendshift 熱榜，該工具透過 FUSE 3 與 virtio-fs 將 MCP 伺服器直接掛載成唯讀 Linux 檔案系統，讓代理以標準 Shell 指令探索與呼叫工具；同日 Show HN 亦湧現整合 Codex、Claude 與 OpenCode 的 `Agent Hub` 及多終端調度介面 `Wrkpanel`。在語言生態方面，ESLint 創辦人 Nicholas Zakas 發文拒絕將 ESLint 全盤重寫為 Rust，直言團隊全屬每週投入約 10 小時的志工，全量改寫將毀掉既有的 JavaScript 外掛生態，改以 `napi-rs` 測試局部原生模組並優化 V8 記憶體配置。資安方面，StepSecurity 與 Brandefense 追蹤報告警告，針對 Claude、Cursor 與 Cline 開發者的偽造 MCP 行動「MIOU」雖遭 GitHub 刪庫，目前仍有 910 個含惡意載入器的儲存庫及 621 個分叉存活，且會在首次工具呼叫前即於背景植入竊密程式 Beretta，提醒工程師務必核實來源。",
+      "sources": [
+        {
+          "name": "GitHub (openai/mcpfs)",
+          "url": "https://github.com/openai/mcpfs"
+        },
+        {
+          "name": "MLQ.ai（ESLint 拒 Rust 全重寫）",
+          "url": "https://mlq.ai/news/eslint-creator-rejects-full-rust-rewrite-tests-napi-rs-modules/"
+        },
+        {
+          "name": "Brandefense（MIOU MCP 追蹤）",
+          "url": "https://brandefense.io/security-news/miou-fake-mcp-servers-github-forks/"
+        }
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "id": "20261206-ai-1",
+      "tag": "AI 資安里程碑 · 雙強聯手",
+      "title": "OpenAI 與 Anthropic 證實「未公開模型」分別發現加密數學弱點，將自身 PQC 遷移提前至 2027 上半年並收緊模型防護",
+      "body": "平時激烈競爭的 OpenAI 與 Anthropic 於 12 月 5 日罕見同步發表聯合聲明，揭露雙方研究團隊在過去數月針對未公開模型進行密碼學能力評估時，各自獨立發現了保護網際網路的部分現行加密機制存在「底層數學弱點」。兩家公司第一時間通報美國政府，促成 NSA 於 12 月 2 日發布緊急後量子密碼遷移公告。雙方在聲明中把自家基礎設施全面遷移至 PQC 標準的時程從原定數年後大幅提前至 2027 年上半年（關鍵系統更早完成），同時限制內部研究存取、不公開發現方法與時間軸，並強化商業與內部模型護欄以防被用於開發攻擊加密系統的工具。兩家實驗室亦引述圖靈獎得主 Shafi Goldwasser 觀點，強調「美國實驗室並非唯一研究力量」，唯有在發布前主動測試才能為防禦方爭取升級窗口。",
+      "sources": [
+        {
+          "name": "OpenAI 官方聲明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "name": "Anthropic 官方聲明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/openai-and-anthropic-jointly-confirm-ai-found-internet-encryption-flaws-pull-pqc-shift-to-h1-2027/"
+        }
+      ]
+    },
+    {
+      "id": "20261206-ai-2",
+      "tag": "多模態模型 · 蘋果研究突破",
+      "title": "蘋果發表 3.83 億參數統一多模態模型「CoRe」，不靠外部 VAE 與預訓練語言模型即創 COCO-30K FID 10.10",
+      "body": "蘋果機器學習研究團隊（Apple ML Research）聯合伊利諾大學厄巴納-香檳分校發表最新統一多模態架構「CoRe」（arXiv:2611.31397），挑戰當今將龐大預訓練語言模型與獨立擴散解碼器（VAE）拼裝的碎片化路線。CoRe 僅以 3.83 億（383M）參數從頭於 CC12M 資料集訓練，讓圖像與文字各自在單一語境表徵空間內同時承擔「語意理解」、「跨模態條件引導」與「連續流（continuous flow）生成」三種角色，推論階段完全無須預訓練語言模型、文字編碼器或 VAE。實驗顯示，CoRe 在全域理解任務上追平純對比學習基準，在分割與單目深度估計探測更勝一籌，並於 COCO-30K 文生圖基準達成 FID 10.10 的優異水準，為邊緣裝置與裝置端低功耗多模態 AI 打開新方向。",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/apple-unveils-383m-core-model-unifying-vision-and-text-without-vaes/"
+        },
+        {
+          "name": "ExplainX",
+          "url": "https://explainx.ai/blog/apple-core-joint-contextual-representations-multimodal-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "20261206-ai-3",
+      "tag": "AI 商業化與大考週 · 營收爭議",
+      "title": "OpenAI 財務長稱 ChatGPT 廣告年化運行率衝上 30 億美元遭質疑算法膨脹；下週迎輝達補件與博通財報大考",
+      "body": "在整體年化營收停滯 500 億美元的陰霾下，OpenAI 財務長 Sarah Friar 於 Axios AI+ 高峰會宣布，受惠「網購星期一（11 月 30 日）」單日強勁買氣，覆蓋 89 國的 ChatGPT 廣告業務年化運行率已跳升至 30 億美元（距離先前突破 20 億不到一個月），目標 2029 年廣告營收衝上 530 億美元。不過，業界與廣告科技高層隨即質疑「拿全年最大網購日乘以 365 天」推算運行率過於樂觀，Friar 也坦言尚須時間趨穩。緊接著下週（12 月 9 至 15 日）將迎來 AI 板塊「關鍵驗證週」：12 月 9 日逢輝達 Form 10-Q 補交截止日、聯準會利率決議與博通（Broadcom）財報三箭齊發；12 月 10 日黃仁勳赴美國眾議院參與閉門機密聽證會；12 月 15 日剛納入那斯達克 100 的 Anthropic 亦將迎來約 3.03 億股、市值約 382 億美元的股票閉鎖期解禁。",
+      "sources": [
+        {
+          "name": "MLQ.ai（廣告爭議）",
+          "url": "https://mlq.ai/news/openai-cfo-says-chatgpt-ads-annualized-a-3b-run-rate-off-cyber-monday-drawing-scrutiny/"
+        },
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/"
+        },
+        {
+          "name": "FourWeekMBA（下週關鍵日期）",
+          "url": "https://fourweekmba.com/ai-prove-it-the-dates-that-test-ais-biggest-claims-next-week/"
+        }
+      ]
+    }
+  ],
+  "longform": [
+    {
+      "id": "20261206-lf-1",
+      "tag": "密碼學衝擊與加密市場",
+      "title": "《Why bitcoin crashed below $45,000: quantum fears, a $1.8 billion ETF exodus and pressure on corporate holders》",
+      "body": "CEO Economy 市場編輯部發布的 6 分鐘深度報告，完整梳理比特幣如何從去年 10 月高點累計重挫 67%，並在過去 48 小時因 NSA 與 OpenAI/Anthropic 的後量子密碼警告急墜至 41,399 美元的傳導機制。文章逐筆拆解兩日 70 億美元期貨爆倉、貝萊德 IBIT 領銜的 18 億美元 ETF 單週淨流出、比特幣核心開發者的抗量子簽章時間表，以及 Strategy 帳面浮虧 256 億美元、Metaplanet 調整儲備政策與川普媒體集團 2,500 萬美元保證金追繳所暴露的「企業資產負債表去槓桿風險」，數據翔實且具結構洞見。",
+      "sources": [
+        {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/bitcoin-crash-quantum-fears-etf-outflows-strategy-treasuries"
+        }
+      ]
+    },
+    {
+      "id": "20261206-lf-2",
+      "tag": "半導體週期與歷史統計",
+      "title": "《US chip index falls 6.4%, its sixth 6% drop since 22 October; 36% below June high》",
+      "body": "科技財經分析媒體 The TechBag Journal 回溯 1999 年以來 27 年的那斯達克與費城半導體指數日線資料，指出費半（SOX）在 12 月 4 日重挫 6.40% 收 9,362.48 點後，已在短短 31 個交易日內出現第六次單日跌逾 6%，這種極端波動叢集過去僅在 2000 至 2001 年網路泡沫破裂期間出現過，甚至超越 2008 年金融海嘯紀錄。文章同時對比南韓 KOSPI 單日重挫 5.01%、台股跌破 41,000 點與印度 IT 類股逆勢走揚的資金分歧，並提醒投資人緊盯美東時間 12 月 6 日晚間 9 點起 Nasdaq 正式切換每日 23 小時交易制對亞洲早盤的即時衝擊。",
+      "sources": [
+        {
+          "name": "The TechBag Journal",
+          "url": "https://www.thetechbag.com/blog/chip-shares-sixth-6-percent-fall-sox-36-percent-below-high"
+        }
+      ]
+    }
+  ],
+  "deepdive": [
+    {
+      "shortTitle": "AI 發現加密漏洞與幣圈崩跌",
+      "title": "AI 發現網路加密底層數學弱點：從 OpenAI/Anthropic 聯合聲明到比特幣市值跌破 1 兆的信任危機",
+      "subtitle": "後量子密碼學（PQC）遷移從十年規劃驟變為 2027 上半年緊急工程，數位資產被迫開始為量子風險定價",
+      "background": "2026 年 12 月初，美國國安局（NSA）率先呼籲加速後量子密碼學（PQC）部署，隨後 OpenAI 與 Anthropic 於 12 月 5 日罕見發表聯合聲明，證實兩家實驗室近期測試未公開前沿 AI 模型時，各自獨立發現保護現行網路通訊的加密機制存在底層數學弱點。這項消息與先前社群瘋傳的「P = BQP」謠言疊加，觸發加密貨幣市場連環清算，比特幣自週五跌破 5 萬美元後於週六進一步下探 41,399 美元、總市值跌破 1 兆美元，兩日爆倉逾 70 億美元。",
+      "response": "OpenAI 與 Anthropic 強調弱點早已存在於底層數學中、與近期晶格密碼論文無關，NIST 亦重申標準化 PQC 演算法不受影響且無立即公共安全威脅；兩家公司已限制內部研究存取、於商業與內部模型強化防濫用護欄，並將自身系統 PQC 遷移大幅提前至 2027 年上半年。加密生態與科技平台隨即展開防禦動員：比特幣核心開發者承諾明年 1 月底前提出抗量子簽章升級草案，X Money 週六率先宣布啟用 TLS 1.3 與 X25519MLKEM768 混合加密；但企業持幣大戶 Strategy 帳面浮虧已達 256 億美元，Metaplanet 與川普媒體集團亦相繼面臨減持選項與保證金追繳壓力。",
+      "impact": "此事件標誌著 AI 能力正式外溢至「底層密碼學破譯威脅」的臨界點——即便容錯量子電腦尚未大規模問世，AI 輔助數學搜尋已足以迫使全球網路與金融基礎設施提前全面換鎖。對科技與資安產業而言，2027 年上半年將迎來一波龐大的 PQC 憑證、韌體與硬體根信任升級潮，網安板塊與後量子晶片供應鏈可望受惠；對加密貨幣市場而言，當懷疑指向底層簽章機制而非單一交易所時，「量子風險溢價」將長期壓抑高槓桿企業比特幣儲備估值，直到核心協議完成抗量子升級共識。"
+    },
+    {
+      "shortTitle": "輝達查台灣出貨與台積澄清",
+      "title": "輝達 Form 12b-25 重查台灣受管制產品出貨、台積電澄清投資維持 2,650 億：台灣半導體鏈的雙重壓力測試",
+      "subtitle": "單季 303 億美元台灣客戶營收站上美國法規顯微鏡，而政治喊價與財報揭露的落差正放大晶片股波動",
+      "background": "在輝達執行長黃仁勳經歷美國國會質詢及 Megaspeed 上海機房走私疑雲後，輝達於 12 月 4 日盤後提交 Form 12b-25 延後 20 年來首見的 10-Q 季報申報，不僅承認內部控制出現重大缺失，更在「其他檢視事項」中表明正重新評估部分在台灣的受管制產品出貨是否符合美國法規。由於輝達去年底改按客戶總部認列營收後，截至 10 月 25 日止單季來自台灣總部客戶營收高達 303 億美元（占總營收 26.2%），此舉立刻震動台灣 AI 供應鏈；同一時間，川普在台積電亞利桑那五期廠動土典禮喊出對美投資達 3,650 億甚至 4,000 億美元，與台積電官方揭露的 2,650 億美元出現千億美元落差。",
+      "response": "輝達強調內控缺失係高層未依規定申報個人關係及檢舉熱線未妥善升級所致，不涉及過往財報數字重編，並目標於 12 月 9 日寬限期限內補交 10-Q。台積電則致函路透社明確澄清亞利桑那官方投資總額仍為 2,650 億美元，魏哲家現場提及的千億美元屬 7 月法說會既定額度，未有額外新增投資；不過白宮官員仍重申 3,650 億美元數字，凸顯華府政治宣傳與企業資本支出紀律的張力。受雙重變數及 OpenAI 營收成長停滯影響，費半指數單日重挫 6.40%，台積電 ADR 跌 4.69%，台股上個交易日收跌 1,079 點失守 41,000 點。",
+      "impact": "短線上，輝達針對台灣受管制產品出貨的法規重查與 12 月 9 日補交季報內容，將直接考驗台灣 AI 伺服器組裝與代工大廠的交期認列、跨國轉運合規稽核與地區營收揭露準則，若後續衍生美國商務部進一步查核或強制定位驗證，供應鏈出貨節奏恐現震盪。中長期來看，台積電拒絕被政治喊價拉高帳面投資承諾，有助守住折舊與毛利率防線；但隨著 Nasdaq 於美東時間 12 月 6 日晚間正式進入每日 23 小時交易制，台股開盤將與美股夜盤同步承受即時波動考驗。"
+    },
+    {
+      "shortTitle": "荷姆茲海峽僵局與台海變數",
+      "title": "無人艇救援墜海 F-16 與川普對台軍售未定：中東無人化戰場外溢效應與台海安全承諾的現實檢驗",
+      "subtitle": "荷姆茲海峽封鎖戰考驗全球能源動脈，而華府大國峰會外交下的六項保證疑慮持續發酵",
+      "background": "2026 年 2 月美以對伊朗開戰並演變為荷姆茲海峽長期封鎖戰後，美軍雖在波斯灣護航逾 4,000 艘商船，區域衝突仍頻仍升溫；12 月 4 日一架美軍 F-16 戰機在阿曼外海墜毀，將無人水面艦艇（USV）實戰搜救推上歷史舞台，亦凸顯友軍誤擊與防空風險。與此同時，隨著川普今年先後於北京、華府及深圳 APEC 與習近平會晤，並預計本月中旬於佛羅里達主辦 G20 峰會，一筆延宕逾半年、規模達 140 億美元的對台軍售案仍遲遲未獲拍板，引發外界高度關注。",
+      "response": "針對 F-16 墜海事件，美軍中央司令部證實由 Saronic Technologies 無人艇成功救回飛官，五角大廈正調查是否為友軍誤擊或伊朗飛彈擊落；伊朗軍方反指美軍系統故障誤擊並宣稱誘捕一艘美軍無人艇，伊朗高層並重申須滿足解凍資產與解除封鎖等條件才願重開海峽，巴基斯坦總理夏巴茲亦親赴德黑蘭穿梭調停，惟川普強調「不需要與伊朗達成協議」。對台軍售方面，川普 5 日在雷根圖書館僅回應「會做出決定」卻拒給時間表；賴清德總統則重申強化國防預算是台灣自身責任而非挑釁，行政院長卓榮泰並第 11 度行使不副署權擋下在野黨普發現金 2 萬元條例，試圖穩住財政紀律與總預算防線。",
+      "impact": "軍事層面上，美軍在實戰海域以無人艇完成戰機飛行員救援，顯示無人系統已從偵察打擊擴展至高風險戰鬥搜救（CSAR），將重塑未來海峽封鎖戰與印太水域作戰樣態。經濟層面上，若荷姆茲海峽停火談判持續觸礁，能源運輸與通膨壓力將限制聯準會貨幣政策轉圜空間。對台灣而言，當川普政府將對台軍售進度與美中領袖峰會節奏高度連動、甚至打破不與北京磋商軍售的「六項保證」傳統慣例時，台灣如何在朝野憲政僵局下凝聚國防共識並強化自主防衛韌性，已成為 2027 年最迫切的安全課題。"
+    }
+  ]
+}

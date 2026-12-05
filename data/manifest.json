@@ -1,7 +1,14 @@
 {
-  "latest": "2026-12-05",
-  "count": 2,
+  "latest": "2026-12-06",
+  "count": 3,
   "editions": [
+    {
+      "date": "2026-12-06",
+      "shortLabel": "12/06 (日)",
+      "fullDate": "2026 年 12 月 6 日 · 星期日",
+      "leadTitle": "OpenAI 與 Anthropic 罕見聯合證實「AI 發現網路加密數學弱點」；比特幣週末閃崩至 4.14 萬美元、市值跌破 1 兆",
+      "file": "data/2026-12-06.json"
+    },
     {
       "date": "2026-12-05",
       "shortLabel": "12/05 (六)",
