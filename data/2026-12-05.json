@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-05",
+  "shortLabel": "12/05 (六)",
+  "fullDate": "2026 年 12 月 5 日 · 星期六",
+  "metrics": [
+    {
+      "label": "輝達 (NVDA)",
+      "val": "$138.81",
+      "note": "收跌 7.8%、盤後續跌 2%，20 年來首度延後提交 10-Q 季報",
+      "tone": "red"
+    },
+    {
+      "label": "那斯達克指數",
+      "val": "24,186.78",
+      "note": "重挫 586.24 點 (-2.37%)，OpenAI 營收停滯引爆 AI 賣壓",
+      "tone": "amber"
+    },
+    {
+      "label": "美 11 月非農",
+      "val": "-6,000 人",
+      "note": "遠遜預期 +9 萬、前兩月下修 7.8 萬，失業率反降至 4.0%",
+      "tone": "blue"
+    },
+    {
+      "label": "台積電對美投資",
+      "val": "$3,650 億",
+      "note": "魏哲家鳳凰城現場再加碼 1,000 億美元，川普喊攻 1.4 奈米",
+      "tone": "teal"
+    }
+  ],
+  "leadNews": {
+    "id": "20261205-lead",
+    "tag": "頭條焦點 · 台美半導體",
+    "title": "台積電再加碼 1,000 億美元！對美總投資飆上 3,650 億，川普親赴鳳凰城喊「五期廠量產全球首批 1.4 奈米」",
+    "body": "美國總統川普當地時間 12 月 4 日親赴亞利桑那州鳳凰城，出席台積電五期晶圓廠動土典禮。台積電董事長暨執行長魏哲家登台開場僅兩分鐘，便宣布對美再加碼 1,000 億美元投資並同步啟動占地 900 英畝的南園區開發計畫，使台積電在亞利桑那的累計承諾投資總額從今年 7 月的 2,650 億美元一舉躍升至 3,650 億美元，整體規劃涵蓋 12 座晶圓與先進封裝廠及一座研發中心。川普盛讚此為「美國史上單一最大工業投資」，宣稱五期廠將生產全球首批 1.4 奈米晶片，並強調「兩年內不來設廠就課 200% 關稅」；商務部長盧特尼克亦披露美台 5,000 億美元協議，目標將美國先進晶片本土製造占比推升至四成乃至五成。蘋果執行董事長庫克、超微執行長蘇姿丰、高通執行長艾蒙、美光執行長梅羅塔與博通執行長陳福陽等科技巨頭領袖均親臨站台，唯獨剛遭國會圍剿的輝達執行長黃仁勳缺席。",
+    "stats": [
+      {
+        "val": "3,650 億美元",
+        "label": "台積電在亞利桑那累計承諾投資總額"
+      },
+      {
+        "val": "12 座廠＋研發",
+        "label": "涵蓋晶圓廠、先進封裝與研發中心規模"
+      },
+      {
+        "val": "18,000 名",
+        "label": "魏哲家預估台積電在美直接就業人數"
+      }
+    ],
+    "sources": [
+      {
+        "name": "風傳媒",
+        "url": "https://www.storm.mg/article/11188012"
+      },
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site"
+      },
+      {
+        "name": "South China Morning Post",
+        "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion"
+      }
+    ]
+  },
+  "sideNews": [
+    {
+      "id": "20261205-news-2",
+      "tag": "美股重挫 · AI 雙重利空",
+      "title": "輝達 20 年來首度延後提交 10-Q 季報並揭露內控重大缺失；OpenAI 營收停滯拖累那指重挫 2.37%",
+      "body": "輝達（NVIDIA）週五正式通報美國證管會（SEC），因董事會對執行長黃仁勳的調查尚未完成，無法如期於 12 月 4 日期限提交本季 Form 10-Q 季報——為 20 年來首見——並揭露財務報告內部控制出現「重大缺失」，指高層未能樹立適當頂層風氣且未依政策申報個人關係，但強調不影響過往財報正確性。輝達收盤重挫 7.8% 至 138.81 美元，盤後續跌 2.0% 至 136.00 美元，自 10 月高點累計跌幅逾四成。同日《華爾街日報》爆出 OpenAI 11 月底年化營收停滯在 500 億美元、落後第四季內部目標近 20%，重創甲骨文盤中大跌逾 9% 至近三年低點、CoreWeave 暴跌 12.2%。雙重利空拖累那斯達克指數重挫 586.24 點（-2.37%）收 24,186.78 點，標普 500 跌 1.47% 收 7,297.07 點，道瓊跌 396.08 點（-0.77%）收 50,760.79 點；比特幣同步再瀉 8.5% 跌破 5 萬美元關卡至約 48,300 美元。",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+        },
+        {
+          "name": "商傳媒",
+          "url": "https://sunmedia.tw/news/finance/1796426412-%E8%BC%9D%E9%81%9420%E5%B9%B4%E4%BE%86%E9%A6%96%E5%BA%A6%E5%BB%B6%E5%BE%8C%E6%8F%90%E4%BA%A4%E5%AD%A3%E5%A0%B1%E3%80%80%E8%82%A1%E5%83%B9%E9%80%B1%E4%BA%94%E7%9B%A4%E4%B8%AD%E9%87%8D%E6%8C%AB%E9%80%BE7%25"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+        }
+      ]
+    },
+    {
+      "id": "20261205-news-3",
+      "tag": "美國經濟 · 聯準會前哨",
+      "title": "美 11 月非農就業意外減少 6,000 人、失業率反降至 4.0%，聯準會下週會議面臨矛盾訊號",
+      "body": "美國勞工統計局（BLS）週五公布，11 月非農就業人口意外減少 6,000 人，大幅遜於市場預估的增加 9 萬人，且 9、10 兩個月就業數據合計下修 7.8 萬人（10 月下修為增 14.4 萬人）；休閒餐旅與運輸倉儲為主要減員產業，製造業則逆勢增加 1.3 萬人。不過失業率卻由 4.1% 意外下滑至 4.0%，民間部門平均時薪月增 0.2%、年增 3.0% 符合預期。報告發布後，10 年期美債殖利率滑落 5 個基點至 5.02%，美元指數小跌 0.12% 至 104.92，黃金上漲 1.0% 至約每盎司 3,810 美元。在 12 月 8 至 9 日聯準會（Fed）利率會議前夕，招聘停滯與低失業率並存讓市場對升息決策與 2027 年初利率指引高度警戒。",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680910"
+        },
+        {
+          "name": "Charles Schwab",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+        },
+        {
+          "name": "LINE TODAY",
+          "url": "https://today.line.me/tw/v3/article/kE1kqvJ"
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "id": "20261205-soc-1",
+      "tag": "X 社群熱議 · 加密與 AI 論戰",
+      "title": "「OpenAI 證出 P = BQP」謠言引爆 X 恐慌研究員急闢謠；《大賣空》原型人物警告 AI 營收停滯風險",
+      "body": "隨著比特幣週五延續跌勢失守 5 萬美元大關、下探約 48,300 美元，X 平台瘋傳「OpenAI 內部突破已證明計算複雜度 P = BQP、代表密碼學防線即將瓦解」的震撼傳言，迫使 OpenAI 研究員 Dan Roberts 緊急發文闢謠「OpenAI 並未證明 P = BQP」。同時間，《大賣空》原型人物 Steve Eisman 在節目與社群痛批 OpenAI 以「仍在早期階段」輕描淡寫 500 億美元年化營收停滯根本是無稽之談，並警告 OpenAI 與 Anthropic 合計背負約 2 兆美元算力合約承諾，一旦無法履約，衝擊將直接貫穿占標普 500 權重至少六成的 AI 概念股。",
+      "sources": [
+        {
+          "name": "MLQ.ai（OpenAI 研究員闢謠）",
+          "url": "https://mlq.ai/news/no-openai-has-not-proved-p-bqp-one-of-its-researchers-says/"
+        },
+        {
+          "name": "BigGo Finance（Steve Eisman 評論）",
+          "url": "https://finance.biggo.com/news/2286351a499f9764"
+        }
+      ]
+    },
+    {
+      "id": "20261205-soc-2",
+      "tag": "微博熱搜 · 遊戲與兩岸敏感線",
+      "title": "《GTA VI》修車廠驚見中華民國國旗衝上微博 4,600 萬閱讀，中國官媒痛批、台灣網友笑稱「防盜版彩蛋」",
+      "body": "上月上市首日狂賣 37.9 億美元的電玩大作《俠盜獵車手 VI》（GTA VI）雖從未獲准在中國發行，卻吸引大量中國玩家透過水貨主機與海外商店遊玩。近日台灣玩家在 Threads 分享遊戲內一間修車廠上方整排彩繪國旗截圖，當中出現中華民國國旗卻未見五星旗，瞬間引爆中國網路抵制潮，相關標籤在微博閱讀量衝破 4,600 萬次。《環球時報》與北京廣播電視台相繼點名要求開發商 Rockstar Games 修正，中國外交部回應不了解情況並重申一中原則；台灣網友則打趣稱這面國旗堪稱「最強防盜版與正版驗證設計」。",
+      "sources": [
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868926"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag"
+        }
+      ]
+    },
+    {
+      "id": "20261205-soc-3",
+      "tag": "GitHub 與開發者社群 · 資安鑑識",
+      "title": "GitHub 提交歷史曝光 80,409 條中文駭客間諜指令！「影雲行動」鎖定 23 國政府與台灣主要政黨",
+      "body": "資安業者 Apiiro 最新調查在開發者與資安圈掀起震撼：中文間諜駭客組織「影雲行動（Operation ShadowCloud）」自 2024 年 11 月起長達兩年濫用 104 個公開 GitHub 儲存庫作為 GitDoor 後門的命令與控制（C2）通道。攻擊者原以為批次刪除檔案即可滅跡，卻因 Git 提交歷史（commit history）留存，讓研究人員完整解碼針對 23 國政府與軍工機構的 80,409 條間諜指令與 494 支 Windows 惡意程式（含微軟 6 月修補的 CVE-2026-42980 漏洞利用與 Signal 桌面版解密工具），其中更包含台灣主要政黨訪陸前談話要點與選前電腦目標。GitHub 已下架相關儲存庫，這起「把 GitHub 當 C2 卻敗給 git log」的案例引發工程師社群熱烈討論。",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+        },
+        {
+          "name": "Apiiro 研究報告",
+          "url": "https://apiiro.com/blog/gitdoor"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868848"
+        }
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "id": "20261205-ai-1",
+      "tag": "AI 商業化 · 前沿實驗室交鋒",
+      "title": "OpenAI 年化營收停滯 500 億美元引發算力泡沫疑慮；Anthropic 公開預訓練損失曲線反擊限速指標",
+      "body": "《華爾街日報》報導指出，OpenAI 截至 11 月底年化營收停滯在約 500 億美元、過去兩個月幾乎原地踏步，落後其第四季內部目標近 20%，主因包括 GPT-6.2 上市表現不如預期，直接重擊甲骨文與 CoreWeave 等算力夥伴股價。同日，Anthropic 共同創辦人暨首席科學官 Jared Kaplan 罕見公開 Claude 預訓練損失曲線（pretraining loss curve）並與 OpenAI 數據對照，正面回應 OpenAI 首席科學家 Jakub Pachocki 提議以預訓練損失作為全球限速標準的方案，主張單一指標不足以決定前沿 AI 安全節奏；外媒並傳出歐盟執委會正醞釀依《AI 法案》對 OpenAI 與 Anthropic 啟動正式執法調查。",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/openai-year-end-revenue-target-gpt-6-2-120426"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-openai-pacing-frontier-ai/"
+        },
+        {
+          "name": "MLQ.ai（歐盟 AI 法案報導）",
+          "url": "https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/"
+        }
+      ]
+    },
+    {
+      "id": "20261205-ai-2",
+      "tag": "全球 AI 治理 · 英美同步出招",
+      "title": "英王查爾斯三世攜手六大 AI 巨頭發布「鄧弗里斯宮十項原則」；比爾蓋茲致函美國國會提 7 點立法藍圖",
+      "body": "英國國王查爾斯三世 4 日於白金漢宮招待 Google DeepMind、輝達、OpenAI、Anthropic、微軟與亞馬遜代表，正式發表由 Ditchley Foundation 公布的《鄧弗里斯宮十項原則（Dumfries House Principles）》，明定決定生死、定罪與剝奪自由或醫療照護之權力必須保留在人類手中，強大模型部署前應受嚴格測試。大西洋彼岸，微軟共同創辦人比爾蓋茲同日向即將於明年 1 月就職的第 120 屆美國國會發表公開信，直言過去一向期盼科技愈快愈好，「唯獨對 AI 感受不同」，提出百日七大行動建議，涵蓋設立單一跨部會 AI 監管機構、強制前沿模型安全揭露、立法保護未成年人免於 AI 伴侶危害、調整稅制鼓勵僱用人類並討論保留「限人類從事」的工作。",
+      "sources": [
+        {
+          "name": "MLQ.ai（英王十項原則）",
+          "url": "https://mlq.ai/news/king-charles-and-ai-companies-unveil-10-principles-for-ai/"
+        },
+        {
+          "name": "GatesNotes（比爾蓋茲公開信）",
+          "url": "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation"
+        }
+      ]
+    },
+    {
+      "id": "20261205-ai-3",
+      "tag": "台灣主權 AI · 繁中語料里程碑",
+      "title": "台灣主權 AI 訓練語料庫不到一年激增逾 10 倍至 65 億 Tokens，鴻海、Google 與華碩獲授權取用",
+      "body": "數位發展部 4 日宣布，台灣「主權 AI 訓練語料庫」上線不到一年，規模已由初期的 6 億個 Tokens 躍增逾 10 倍至 65 億個 Tokens，集結逾 200 個政府機關、超過 8,000 項資料集。數發部政務次長侯宜秀強調「資料是 AI 的燃料」，累積反映台灣歷史、日常生活、政務運作與產業專業的本土繁體中文語料，是確保台灣在全球 AI 版圖中維持能見度的關鍵。目前包含鴻海、Google、華碩、國科會、工研院與多所大專院校皆已獲授權使用，已有本土 AI 企業運用該語料訓練繁中專業模型，準備投入司法、資安與金融等垂直場域。",
+      "sources": [
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868922"
+        }
+      ]
+    }
+  ],
+  "longform": [
+    {
+      "id": "20261205-lf-1",
+      "tag": "AI 政策與勞動衝擊",
+      "title": "《An open letter to Congress: A bipartisan AI agenda for the first 100 days》",
+      "body": "微軟共同創辦人比爾蓋茲（Bill Gates）4 日親筆撰寫的長篇公開信，罕見以近乎危機動員的語氣拆解為何 AI 與個人電腦或網際網路的歷史類比完全失真——人類不必花二十年適應 AI，而是 AI 主動以自然語言適應人類，並將在十年內同時重塑白領與藍領勞動結構。文章除提出第 120 屆美國國會百日七大立法議程，更直面「稅制不應只獎勵自動化」、AI 伴侶對青少年的心理風險，以及美國如何在 2027 年主辦 G7 峰會前與中國建立資安與生安防線，是年底最值得細讀的 AI 治理政策藍圖。",
+      "sources": [
+        {
+          "name": "GatesNotes",
+          "url": "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress"
+        }
+      ]
+    },
+    {
+      "id": "20261205-lf-2",
+      "tag": "資安鑑識與情報分析",
+      "title": "《GitDoor: Chinese espionage commands decoded from GitHub》",
+      "body": "以色列資安研究機構 Apiiro 發布的深度技術鑑識長文，完整還原中文間諜組織「影雲行動（Operation ShadowCloud）」如何歷時兩年把公開 GitHub 儲存庫當作隱密 C2 通道，並因操作員刪除檔案卻忽略 Git 提交歷史不可抹滅的特性，讓 80,409 條跨國偵察指令與 494 支惡意程式全數攤在陽光下。報告詳盡分析其涵蓋台灣政黨、海巡與 23 國政府部會的任務分配結構、惡意程式演進與完整防禦指標（IOCs），對企業資安團隊與開發者具有極高警示意義。",
+      "sources": [
+        {
+          "name": "Apiiro",
+          "url": "https://apiiro.com/blog/gitdoor"
+        },
+        {
+          "name": "The Hacker News 導讀",
+          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+        }
+      ]
+    }
+  ],
+  "deepdive": [
+    {
+      "shortTitle": "台積電 3,650 億押注美國",
+      "title": "魏哲家現場再加碼千億美元：台積電亞利桑那 3,650 億豪賭與「矽盾」再平衡",
+      "subtitle": "從 2020 年 120 億單廠暴增 30 倍至 12 座廠與研發中心，台灣半導體面臨產能外移與關稅施壓的結構抉擇",
+      "background": "台積電自 2020 年宣布赴亞利桑那建廠時初始投資額僅 120 億美元，隨後歷經去年白宮會晤加碼與今年 7 月擴大至 2,650 億美元。當地時間 12 月 4 日，美國總統川普親臨鳳凰城出席五期晶圓廠動土典禮，台積電董事長魏哲家開場僅兩分鐘便再度突襲宣布加碼 1,000 億美元並啟動占地 900 英畝的南園區開發，使六年內對美總承諾投資額暴增約 30 倍至 3,650 億美元，規劃規模涵蓋 12 座晶圓與先進封裝廠及一座研發中心。",
+      "response": "川普在現場高調將這波投資歸功於「兩年內不赴美蓋廠就課 200% 關稅」的施壓策略，並宣稱五期廠將生產全球首批 1.4 奈米晶片；商務部長盧特尼克更公開披露美台 5,000 億美元協議，明言要把美國先進晶片本土製造占比從不到 2% 拉升至四成再邁向五成。蘋果庫克、超微蘇姿丰、高通艾蒙、美光梅羅塔與博通陳福陽等美國核心客戶全數到場力挺，顯示在美建立在地先進製程產能已成美系科技巨頭不可逆的剛性要求。",
+      "impact": "對台積電而言，龐大的美國資本支出與當地較高的建廠、人力及能源成本，將持續考驗未來數年的毛利率與折舊結構；但藉此換取免關稅豁免、鎖定美系 AI 大客戶長單，並在美國國會 12 月 18 日休會前《國防授權法》可能夾帶三項晶片管制法案的敏感時刻做好政治避險，已是不得不為的戰略布局。對台灣整體而言，當最尖端的 1.4 奈米藍圖開始被美方點名落地亞利桑那，如何以研發母體優勢、良率領先與本土主權 AI 生態維繫「矽盾」的不可替代性，將成為 2027 年最關鍵的結構課題。"
+    },
+    {
+      "shortTitle": "輝達內控缺失與 OpenAI 失速",
+      "title": "輝達 20 年來首度延交季報、OpenAI 營收停滯 500 億：AI 算力帝國迎來信任與變現雙重考驗",
+      "subtitle": "從公司治理裂痕到 2 兆美元算力承諾的回報問號，華爾街開始重新定價 AI 基礎建設周期",
+      "background": "本週 AI 產業在供給與需求兩端同時遭遇重擊：供給端方面，輝達剛歷經執行長黃仁勳在國會聽證會遭兩黨圍剿及法務長證詞矛盾風波，週五再爆 20 年來首度無法如期繳交 SEC Form 10-Q 季報；需求端方面，《華爾街日報》披露 OpenAI 截至 11 月底年化營收停留在約 500 億美元，過去兩個月幾乎零成長且落後第四季內部目標近兩成，GPT-6.2 推出後未能如預期點燃新一輪營收暴衝。",
+      "response": "輝達向 SEC 提交的延遲申報文件罕見承認財務報告內部控制存在「重大缺失」，直指高層未能樹立適當頂層風氣且未依規定申報個人關係，雖強調不涉及過往財報數字重編，仍引發股價單日重挫 7.8% 至 138.81 美元、盤後續跌 2% 至 136 美元，自 10 月高點累計蒸發逾四成市值。OpenAI 內部以「仍在早期階段」淡化營收停滯，卻遭《大賣空》原型人物 Steve Eisman 公開駁斥，資金隨即瘋狂撤出高度綁定 OpenAI 算力合約的甲骨文（盤中跌逾 9%）與 CoreWeave（重挫 12.2%）。",
+      "impact": "當原本支撐兆元級資本支出的「模型營收暴衝→擴大算力投資」飛輪出現雜音，而算力龍頭輝達又同時深陷 SEC 會計調查、晶片出口審查與公司治理危機，華爾街對 AI 板塊的定價邏輯正從「無條件追逐算力擴張」轉向「嚴格檢視商業變現率、合約履約風險與企業內控」。下週台股開盤勢必承受美股科技股重挫與輝達盤後續跌的補跌壓力，AI 伺服器與半導體供應鏈短線波動料將持續放大。"
+    },
+    {
+      "shortTitle": "美非農轉負與聯準會兩難",
+      "title": "美 11 月非農意外減 6,000 人卻見 4.0% 低失業率：聯準會下週利率會議陷入停滯性通膨十字路口",
+      "subtitle": "勞動力供給收縮掩蓋招聘放緩，利率路徑與 5% 美債殖利率成為 2027 年全球資產定價關鍵",
+      "background": "在聯準會（Fed）12 月 8 至 9 日利率決策會議前最後一份關鍵就業數據中，美國 11 月非農就業人口意外月減 6,000 人，遠低於市場預期的增加 9 萬人，且 9、10 兩個月合計再遭下修 7.8 萬人；然而同一份報告的失業率卻由 4.1% 逆勢降至 4.0%，民間平均時薪維持年增 3.0%，對市場拋出極為矛盾的景氣訊號。",
+      "response": "數據發布後債市迅速定價經濟放緩風險，10 年期美債殖利率回落 5 個基點至 5.02%，黃金上揚 1.0% 站上約每盎司 3,810 美元。不過華爾街機構普遍認為，考量先前通膨數據偏高、初領失業金人數處於 57 年半低點，加上移民政策收緊與退休潮導致勞動力供給收縮，聯準會下週按計畫升息的機率依然居高，真正的變數在於會後聲明與利率點陣圖是否暗示 2027 年 1 月繼續緊縮。",
+      "impact": "對全球金融市場而言，「就業動能轉弱、通膨黏性未消、美債殖利率高掛 5%」是最考驗估值的總經組合。若聯準會下週維持鷹派基調，高本益比科技股、加密資產與日圓等非美貨幣將再度承壓；反之若官員將非農轉負視為放緩緊縮的理由而釋出溫和訊號，則有望替歷經 AI 賣壓血洗的美股科技板塊與下週台股帶來短線喘息空間。"
+    }
+  ]
+}
