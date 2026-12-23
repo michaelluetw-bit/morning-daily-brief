@@ -99,6 +99,85 @@
     return n;
   }
 
+  function appendInlineFormatted(parent, text) {
+    const str = String(text || "");
+    const tokenRe = /(\*\*([^*]+)\*\*|`([^`]+)`)/g;
+    let lastIndex = 0;
+    let match;
+    while ((match = tokenRe.exec(str)) !== null) {
+      if (match.index > lastIndex) {
+        parent.appendChild(document.createTextNode(str.slice(lastIndex, match.index)));
+      }
+      if (match[2] !== undefined) {
+        parent.appendChild(node("strong", "", match[2]));
+      } else if (match[3] !== undefined) {
+        parent.appendChild(node("code", "inline-code", match[3]));
+      }
+      lastIndex = tokenRe.lastIndex;
+    }
+    if (lastIndex < str.length) {
+      parent.appendChild(document.createTextNode(str.slice(lastIndex)));
+    }
+  }
+
+  function splitIntoParagraphs(text) {
+    const cleaned = String(text || "").replace(/\r\n/g, "\n").trim();
+    if (!cleaned) return [];
+
+    // Respect explicit paragraph breaks if present
+    const explicit = cleaned
+      .split(/\n{2,}|\n/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (explicit.length > 1) return explicit;
+
+    // Auto-segment long single-block text (legacy editions) at natural sentence boundaries
+    const raw = explicit[0];
+    if (raw.length <= 170) return [raw];
+
+    const sentences = [];
+    let buf = "";
+    let depth = 0;
+    for (let i = 0; i < raw.length; i++) {
+      const ch = raw[i];
+      buf += ch;
+      if (ch === "（" || ch === "(" || ch === "「" || ch === "『" || ch === "《") {
+        depth++;
+      } else if (ch === "）" || ch === ")" || ch === "」" || ch === "』" || ch === "》") {
+        depth = Math.max(0, depth - 1);
+      } else if ((ch === "。" || ch === "！" || ch === "？") && depth === 0) {
+        sentences.push(buf.trim());
+        buf = "";
+      }
+    }
+    if (buf.trim()) sentences.push(buf.trim());
+    if (sentences.length <= 1) return [raw];
+
+    const paragraphs = [];
+    let current = "";
+    for (const s of sentences) {
+      if (current && current.length + s.length > 185) {
+        paragraphs.push(current);
+        current = s;
+      } else {
+        current = current ? `${current}${s}` : s;
+      }
+    }
+    if (current) paragraphs.push(current);
+    return paragraphs;
+  }
+
+  function buildRichBody(text, className) {
+    const wrap = node("div", className);
+    const paragraphs = splitIntoParagraphs(text);
+    for (const para of paragraphs) {
+      const p = node("p");
+      appendInlineFormatted(p, para);
+      wrap.appendChild(p);
+    }
+    return wrap;
+  }
+
   function stripCodeFences(raw) {
     const text = String(raw || "").trim();
     if (!text.startsWith("```")) return text;
@@ -367,7 +446,7 @@
     bodyWrap.appendChild(eyebrow);
 
     bodyWrap.appendChild(node("h3", "story-headline", item.title || ""));
-    bodyWrap.appendChild(node("p", "story-body", item.body || ""));
+    bodyWrap.appendChild(buildRichBody(item.body || "", "story-body"));
     card.appendChild(bodyWrap);
 
     const footer = node("div", "story-footer");
@@ -426,7 +505,7 @@
         leadEl.appendChild(statsRow);
       }
 
-      leadEl.appendChild(node("p", "article-body", lead.body || ""));
+      leadEl.appendChild(buildRichBody(lead.body || "", "article-body"));
 
       const footer = node("div", "story-footer");
       footer.appendChild(createSourcesList(lead.sources));
@@ -513,7 +592,7 @@
         lbl.appendChild(node("span", `block-dot ${blk.dotClass}`));
         lbl.appendChild(node("span", "", blk.label));
         box.appendChild(lbl);
-        box.appendChild(node("p", "", blk.text || ""));
+        box.appendChild(buildRichBody(blk.text || "", "deepdive-body"));
         cols.appendChild(box);
       }
       panel.appendChild(cols);
