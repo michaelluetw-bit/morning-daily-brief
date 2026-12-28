@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-29",
+  "shortLabel": "12/29 (二)",
+  "fullDate": "2026 年 12 月 29 日 · 星期二",
+  "metrics": [
+    {
+      "label": "台股震盪守平／台幣收盤",
+      "val": "37,870.34",
+      "note": "台股昨（28）日受美晶片管制法與美軍空襲古巴拖累，盤中一度重挫 831 點（最低 37,208.29 點），終場跌 169.68 點（-0.45%）收 37,870.34 點失守 38,000 關，成交值逾 6,489 億元，台積電收 2,120 元平盤；新台幣收 33.031 元（小升 1.2 分）",
+      "tone": "red"
+    },
+    {
+      "label": "美股收低／長鑫除名衝擊",
+      "val": "50,482 / 7,419",
+      "note": "美股 28 日小幅收黑：道瓊跌 56.85 點（-0.11%）收 50,482.30 點、標普跌 0.16% 至 7,419 點、那指跌 0.38% 至 25,091 點；美國防部將長鑫存儲（CXMT）移出 1260H 軍企名單，美光盤中跌逾 3%～4%、威騰與 SK 海力士同步走低",
+      "tone": "amber"
+    },
+    {
+      "label": "日圓逼近 163／美債與黃金",
+      "val": "162.89 / 5.04%",
+      "note": "美元避險買盤推升美元兌日圓 28 日盤中觸及 162.89（創 7 月以來近 5 個月低點，尾盤約 162.72），市場戒備日本政府干預；美 10 年期公債殖利率升至 5.04%，黃金收跌 1.06% 至每盎司 3,607.90 美元、WTI 原油跌 1.29%",
+      "tone": "blue"
+    },
+    {
+      "label": "比特幣回測／台 VASP 縮編",
+      "val": "$48,271",
+      "note": "比特幣受避險資金轉往美元與微策略（MicroStrategy）暫停買幣影響下跌約 2%～3.4%，回測 48,100–48,271 美元區間；國內金管會 28 日廢止「跨鏈科技（Chainss／ATRIX）」洗錢防制登記，台灣合規 VASP 業者減為 10 家",
+      "tone": "teal"
+    }
+  ],
+  "leadNews": {
+    "id": "20261229-lead",
+    "tag": "頭條焦點 · 美軍空襲古巴哈瓦那港／古美斷交逐出外交官／1961 年以來首次直接動武",
+    "title": "美軍 4 架 F-35A 空襲古巴哈瓦那港投下 32 枚精準炸彈！古巴宣布與美斷交並逐出外交官，終結 11 年邦交；聯合國秘書長批違反國際法、中俄齊聲譴責，美媒質疑「無人機威脅」證據薄弱",
+    "body": "**1961 年豬玀灣事件以來美國首次對古巴直接動武；哈瓦那凌晨爆炸與斷交震撼西半球**：古巴當地時間 12 月 28 日凌晨 3 時 10 分左右，美國空軍出動 **4 架 F-35A 匿蹤戰機**對古巴首都哈瓦那港的軍事設施與海軍造船廠發動精準空襲，共投下 **32 枚 GBU-39 小直徑精準導引炸彈**，港區倉庫隨即竄出濃煙。這場打擊緊接在美方對古巴長達一年的燃料封鎖之後，成為自 1961 年豬玀灣事件以來美國對古巴本土最直接的軍事行動。古巴政府隨即由總統迪亞斯-卡內爾（Miguel Díaz-Canel）痛批美軍行動「毫無正當理由」，並正式宣布**與美國斷絕外交關係、限期美方外交官離境**，結束雙方自 2015 年復交以來維持 11 年的正式外交關係。\n\n**川普警告「若報復將毀滅性打擊」，聯合國與多國譴責、美媒與民主黨同聲質疑**：美國總統川普隨後在佛州海湖莊園召開記者會，宣稱美軍已摧毀威脅美國本土安全的古巴無人機與飛彈計畫，並指控古巴「允許外國勢力利用領土從事間諜活動」，強硬警告哈瓦那若敢報復將面臨「前所未見的癱瘓性、毀滅性打擊」，強調美軍戰機仍處於待命狀態。然而《經濟學人》、《紐約時報》與《衛報》軍事分析師對美方公布的照片所顯示的簡陋無人機能否威脅美國提出高度質疑；川普被追問其他高階武器證據時僅回稱「這不關你們的事」。國際與美國國內反彈亦迅速擴大：聯合國秘書長**古特雷斯**譴責美方動武違反國際法，**中國、俄羅斯、巴西、墨西哥、伊朗與南非**齊聲譴責；即將接任美國眾議院議長的民主黨領袖 **Hakeem Jeffries** 則怒批白宮未經國會授權或簡報，誓言新國會將採取行動阻止「魯莽且代價高昂的軍事冒險」。",
+    "stats": [
+      {
+        "val": "32 枚 GBU-39",
+        "label": "美軍 4 架 F-35A 戰機 28 日凌晨空襲哈瓦那港海軍造船廠，創 1961 年豬玀灣事件以來美軍對古首次直接空襲"
+      },
+      {
+        "val": "斷交逐客（11 年終結）",
+        "label": "古巴宣布與美斷絕外交關係並驅逐外交官；聯合國秘書長批違反國際法，中、俄及多國公開譴責"
+      },
+      {
+        "val": "162.89 / $3,607.9",
+        "label": "美元避險走強壓低日圓盤中觸 162.89（近 5 個月低點），美股 28 日小跌、黃金收跌 1.06% 至 3,607.90 美元"
+      }
+    ],
+    "sources": [
+      {
+        "name": "CNN（Trump warns Cuba that US may go 'all the way' following Havana strikes）",
+        "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+      },
+      {
+        "name": "風傳媒（美軍空襲哈瓦那後，古巴宣布與美國斷交並逐出外交官）",
+        "url": "https://www.storm.mg/article/11195355"
+      },
+      {
+        "name": "CFR（Timeline: U.S.-Cuba Relations — U.S. Launches Precision Strikes on Cuba）",
+        "url": "https://www.cfr.org/articles/us-cuba-relations"
+      },
+      {
+        "name": "CBS News（U.S. military launches strikes against Cuba following weeks of tensions）",
+        "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      }
+    ]
+  },
+  "sideNews": [
+    {
+      "id": "20261229-news-2",
+      "tag": "台灣與晶片供應鏈 · 台股高低震盪千點收 37,870／美國防部移出長鑫存儲 1260H 名單／跨鏈科技遭廢 VASP",
+      "title": "台股一度重挫 831 點終場跌幅收斂收 37,870.34 點、台積電平盤守 2,120 元！美國防部依法院裁決將中國長鑫存儲（CXMT）移出 1260H 軍企名單重創美光；金管會廢止跨鏈科技 VASP 登記、合規業者剩 10 家",
+      "body": "**台股高低震盪逾千點守住權值錨點；美國防部撤銷長鑫存儲 1260H 軍企標籤震動記憶體股**：受川普不簽不否決讓《2026 出口管制現代化法案》即將生效及美軍空襲古巴雙重擾動，台股 28 日開低後一度暴跌 **831 點**（下探 37,208.29 點），但低接買盤積極進駐帶動收斂，終場小跌 **169.68 點（-0.45%）**、收 **37,870.34 點**（失守 38,000 關），成交值逾 **6,489 億元**。權值龍頭**台積電**收平盤 **2,120 元**，**智邦、台達電**逆勢走強，**和大、Gogolook** 攻上漲停；**新台幣**兌美元收 **33.031 元**（小升 1.2 分）。同時，美國國防部 28 日於《聯邦公報》（文件 2026-26493）公告，為遵循聯邦上訴法院 8 月對禾賽科技（Hesai）案的裁決，正式將中國最大 DRAM 廠**長鑫存儲（CXMT）**移出第 **1260H** 條中國軍事企業清單（但保留未來依其他理由重列之權利，且商務部先進設備出口管制仍維持不變）。消息引發全球記憶體類股 28 日下挫，**美光（Micron）**盤中重挫逾 **3%～4%**，**威騰電子（WDC）**跌約 2%、**SK 海力士**同步承壓。\n\n**金管會廢止跨鏈科技 VASP 登記；四大 AI 平台台灣媒體引用率中央社奪冠**：國內金融監理方面，金管會證期局 28 日更新虛擬資產服務商（VASP）合規名單，正式將營運「Chainss、ATRIX」品牌的**跨鏈科技股份有限公司**移入「廢止洗錢防制登記」名單，使台灣合法完成洗防登記的 VASP 業者從 11 家減為 **10 家**（其中可經營交易平台者僅剩 6 家）。另外，台灣行銷研究學會 28 日發表跨平台 AI 檢索調查顯示，針對相同新聞議題測試 Google AI 摘要、Gemini 與 ChatGPT 等四大平台時，**中央社**被引用率與議題覆蓋率均高居台灣媒體之冠，學者同時憂心 AI 摘要零點擊現象將加深新聞媒體經營困境。",
+      "sources": [
+        {
+          "name": "果仁家（12/28 台股一度重挫 831 點！終場下跌 169 點失守 38,000 點，台積電收 2,120 元）",
+          "url": "https://applealmondrealty.com/posts/57043"
+        },
+        {
+          "name": "MLQ.ai（Pentagon drops China's CXMT from Section 1260H military list, sending Micron lower）",
+          "url": "https://mlq.ai/news/pentagon-removes-chinas-cxmt-from-section-1260h-military-list-sending-micron-and-memory-stocks-lower/"
+        },
+        {
+          "name": "中央社 CNA（VASP 合規名單少 1 家，跨鏈科技遭廢止洗錢防制登記）",
+          "url": "https://www.cna.com.tw/news/afe/202612280262.aspx"
+        },
+        {
+          "name": "中央銀行（2026/12/28 新臺幣／美元銀行間成交收盤匯率 33.031）",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1.html"
+        }
+      ]
+    },
+    {
+      "id": "20261229-news-3",
+      "tag": "國際科技執法與重大資安 · 星國起訴 Megaspeed 輝達晶片案／PaperCut AI 攻擊鏈／HaloPSA 斷線",
+      "title": "新加坡正式起訴 Megaspeed 合謀非法轉移 1.62 億美元輝達 AI 晶片伺服器！576 台設備案已起訴 7 企 5 人、美參院追查輝達稅務減免；PaperCut 零日漏洞遭 AI 攻擊鏈鎖定、HaloPSA 全球託管緊急離線",
+      "body": "**新加坡檢方出手重懲輝達晶片轉運案；美參議員盯上輝達 85.9 億美元出口稅扣抵**：新加坡檢警 28 日正式在國家法院對雲端業者 **Megaspeed International** 提出兩項刑事指控，控告該公司與 Aperia International 共謀非法轉移 **576 台**搭載輝達（NVIDIA）晶片的 AI 伺服器（價值約 **1.6184 億美元**）給另一實體並涉嫌處理犯罪所得。該案源自美方自 2024 年起的出口管制追查及星國自 2025 年 2 月展開的調查，迄今累計已有 **7 家公司與 5 名個人**被起訴，庭審已申請延後八週至明年 2 月。值得注意的是，美國商務部已於今年 11 月將 Megaspeed 列入黑名單，而民主黨參議員 Sheldon Whitehouse 更在 12 月 22 日致函黃仁勳，追問輝達向 Megaspeed 及關聯方銷售時是否申報「外國來源合格收入」出口稅收優惠（輝達財報顯示 2026 財年該項稅務扣抵達 42.1 億美元、三年累計 85.9 億美元）。\n\n**PaperCut 驚爆 AI 生成多步驟零日攻擊；HaloPSA 因 `Halo2Shell` 公開漏洞急關全球服務**：歲末企業軟體連續傳出重大危機！列印管理大廠 **PaperCut** 警告連網的 **PaperCut NG/MF** 伺服器正遭到攻擊者鎖定，該公司指出此次是駭客運用「**複雜的 AI 生成多步驟攻擊鏈**」針對多個未公開 CVE 零日漏洞發動實戰攻擊（由 **Anthropic** 安全研究團隊利用 Claude 重現並協作揭露），安全修補版 **26.0.8 與 25.0.15** 預定於 UTC 28 日 23:00（台北時間 29 日上午 7:00）釋出，且提醒自動化機器人通常在 24–48 小時內即武器化補丁。與此同時，知名 IT 服務管理平台 **HaloPSA** 因研究員公開無須登入即可從 `/api/tickets` 串聯 `wkhtmltoimage` 取得系統權限的 **`Halo2Shell`** 漏洞利用鏈，不得不將橫跨英、歐、美、加、亞太與南非的託管實例全面離線修補。",
+      "sources": [
+        {
+          "name": "OPB / AP（Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips）",
+          "url": "https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+        },
+        {
+          "name": "經濟日報 UDN（涉嫌處理犯罪所得，Megaspeed 遭星國起訴延明年 2 月再訊）",
+          "url": "https://money.udn.com/money/story/5599/9967330"
+        },
+        {
+          "name": "Cyber Unit（PaperCut NG/MF Zero-Days Under Active Attack: Anthropic-Disclosed AI Exploit Chains）",
+          "url": "https://cyberunit.com/insights/papercut-ng-mf-zero-days-active-attack/"
+        },
+        {
+          "name": "Bellator Cyber（HaloPSA Exploit Shutdown Raises MSP Security Risks Across Six Regions）",
+          "url": "https://bellatorcyber.com/blog/halopsa-exploit-shutdown-msp-security-risks"
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "id": "20261229-soc-1",
+      "tag": "X 熱門話題 · 納德拉萬字長文籲為 AI 代理裝「緊急煞車」／美軍空襲古巴／Jay-Z 超級盃血汗爭議",
+      "title": "微軟 CEO 納德拉 X 長文《A Golden Age for the Living》引爆科技與華爾街激辯！直言「應將 AI 模型與代理視為內部風險」並設強制緊急煞車；美古軍事衝突與 Jay-Z 超級盃招募低薪炎上洗版",
+      "body": "**納德拉反思 AI 黃金時代：單季砸 452 億美元卻警告「模型權限必須外部鎖死」**：微軟執行長 **Satya Nadella** 于 27 日在 X 發表題為《**A Golden Age for the Living**》的長文，28 日迅速成為科技與投資 X 圈最熱轉發焦點。他在文中坦承自己對 AI 浪潮的看法「每天都在變」，更借鏡文藝復興歷史發問：「歷史上的黃金時代總在回顧時顯得金光閃閃，但 AI 真的會讓此刻活著的人過得更好嗎？」他強烈主張企業不應把責任外包給演算法，而該**「把 AI 模型與代理視為內部風險（Insider Risks）」**，要求每個代理都必須擁有獨立身分、嚴格限縮的任務權限、人類可讀的行動稽核紀錄，以及**「任何獲授權者都能隨時拉下的緊急煞車（Emergency Brake）」**。由於微軟光在 9 月季度資本支出就高達 **452 億美元**、且自身正大力販售代理控管方案，股價距 11 月歷史高點仍回跌 16%，這篇自省長文立刻在市場與開發圈掀起「AI 治理覺醒 vs. 順便帶貨」的兩極討論。\n\n**美軍空襲古巴佔領政治榜首；娛樂圈炎上 Jay-Z 超級盃中場秀徵才「要舞者自付機酒」**：政治社群在 28 日幾乎被「US Strikes Cuba」、「Havana Harbor」與美國會是否應收復戰爭授權的激辯洗版；在泛娛樂與北美 Reddit／X 圈，TMZ 28 日披露由 **Jay-Z** 主導製作的超級盃中場秀（Super Bowl Halftime Show）正在招募具備樂儀隊與旗隊經驗的現場表演者，卻被踢爆時薪微薄且「不負擔任何外地差旅與住宿費」，引發大批網友怒批「億萬富翁靠所謂難得經驗剝削免費勞力」。",
+      "sources": [
+        {
+          "name": "24/7 Wall St.（Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents）",
+          "url": "https://247wallst.com/investing/2026/12/28/microsoft-ceo-satya-nadella-wants-an-emergency-brake-on-ai-agents/"
+        },
+        {
+          "name": "The Next Web（Satya Nadella wonders if AI will 'actually leave people better off'）",
+          "url": "https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off"
+        },
+        {
+          "name": "Reddit r/popheads（Teatime & Trending Topics — Dec 28, 2026: Jay-Z Super Bowl Casting Backlash）",
+          "url": "https://www.reddit.com/r/popheads/comments/1yvs9w2/teatime_trending_topics_december_28_2026/"
+        }
+      ]
+    },
+    {
+      "id": "20261229-soc-2",
+      "tag": "微博熱搜 · 杭州鬧市逆行衝撞登榜首／川普晶片法 175 萬熱度／大疆競業仲裁 3 前員工敗訴",
+      "title": "杭州鬧市私家車逆線衝紅燈撞飛逾 10 人衝微博熱搜第一！「川普拒簽晶片管制法案」175 萬熱度稱霸科技榜；「大疆競業仲裁 3 名前員工違約成立」點燃工程師與職場人對競業條款的怒火",
+      "body": "**杭州鬧市突發嚴重車禍登熱搜第一；民生與文娛話題交織**：28 日晚間至 29 日清晨，微博熱搜榜首被突發社會事件佔據——浙江**杭州**鬧市發生一輛私家車逆線闖紅燈衝撞行人與非機動車事故，至少造成 **10 多人受傷**，其中 **9 人**送往杭州市第一人民醫院搶救、**2 人傷勢嚴重**，當地警方通報已初步排除司機酒駕並進一步調查肇因，現場畫面震撼社群。同日登上社會與娛樂熱榜的還包括「陝西 34 歲高中男教師墜亡警方介入調查」、「#有些體檢指標暗示有病#」以及「李宇春也是蘋果充電線受害者」（源自綜藝節目修線片段引發果粉強烈共鳴）。\n\n**大疆競業仲裁勝訴掀工程師圈反彈；川普拒簽晶片法熱度破 175 萬**：財經與科技熱搜方面，「川普拒絕簽署晶片管制法案」在微博熱度突破 **175 萬**，高居科技類話題第 1 名；而在職場社群引發最激烈討論的則是 28 日登上熱搜的**「#大疆競業仲裁 3 名前員工違約成立#」**。深圳市勞動人事爭議仲裁委員會裁定 3 名離職後轉赴競爭對手的原大疆員工違反競業限制義務，必須全額返還已領取的競業補償金並支付相應違約金。消息一出，大批科技從業者再度質疑部分大廠將競業協議擴大至基層工程師的合理性，也有法律界人士指出這反映無人機與智慧硬體人才爭奪戰白熱化下的高壓保密現況。",
+      "sources": [
+        {
+          "name": "明報（杭州私家車逆線衝燈撞飛多人 2 重傷，相關話題登微博熱搜榜首）",
+          "url": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/article/20261229/s00013/1798478656478/%E6%9D%AD%E5%B7%9E%E7%A7%81%E5%AE%B6%E8%BB%8A%E9%80%86%E7%B7%9A%E8%A1%9D%E7%87%88-%E6%92%9E%E9%A3%9B%E5%A4%9A%E4%BA%BA2%E9%87%8D%E5%82%B7-%E9%AC%A7%E5%B8%82%E7%99%BC%E7%94%9F-%E5%8F%B8%E6%A9%9F%E6%8E%92%E9%99%A4%E9%85%92%E9%A7%95"
+        },
+        {
+          "name": "搜狐／每日經濟新聞（12 月 28 日熱搜：大疆競業仲裁 3 名前員工違約成立）",
+          "url": "https://m.sohu.com/a/1121002614_121218495?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        },
+        {
+          "name": "TradingView / PANews（微博熱搜顯示川普拒簽晶片管制法案熱度破 175 萬居科技類首位）",
+          "url": "https://tw.tradingview.com/news/panews:2b42bbeeeacdf:0/"
+        }
+      ]
+    },
+    {
+      "id": "20261229-soc-3",
+      "tag": "GitHub 與開發者社群 · Claude Desktop 加密掃描模組爭議／Linux 13 年漏洞 BunkerBuster／Rust 版微信 Agent",
+      "title": "Claude Desktop 驚爆暗藏加密掃描模組 `umber-finch.bin` 搜刮 136 項系統欄位！HN 狂推逾 630 分迫使 Anthropic 緊急下線移除；Rust 開源微信客戶端 `Agent WeChat` 爆紅、Linux 13 年 IPv6 防火牆漏洞 `BunkerBuster` 曝光",
+      "body": "**Anthropic `umber-finch.bin` 逆向報告引爆開發圈炎上，20.3155.2 版緊急移除**：過去 24 小時在 Hacker News（超過 **633 分**）與開發者社群引發最大信任危機的，是獨立研究員團隊 **LiteLoaderCC** 揭露 **Anthropic Claude Desktop** 桌面端暗藏一個 256 KB 的加密模組 **`umber-finch.bin`**：程式登入約 30 秒後會向 `device_check_token` 取得伺服器金鑰解鎖執行，對用戶電腦發起 **153 次系統查詢**並回傳涵蓋硬體識別碼、開放連接埠、安全設定乃至按鍵頻率風險的 **136 個裝置欄位**。Anthropic 資深工程師 Addy Osmani 緊急在 X 回應稱此為偵測帳號農場與轉售的實驗性反濫用測試，「未讀取對話內容且已關閉測試」；LiteLoaderCC 亦於 28 日驗證最新 **macOS 與 Windows 穩定版 `20.3155.2`** 已完全移除該檔案，但「為何在未告知下以加密二進位檔掃描開發者本機」仍引發隱私激辯。\n\n**Linux 13 年核心防火牆繞過漏洞曝光；GitHub 熱議 Rust 開源微信 `Agent WeChat`**：基礎設施方面，Ikotas Labs 28 日公開潛伏 **13 年**的 Linux 核心 IPv6 重組漏洞 **`BunkerBuster`（CVE-2026-157642）**，可誤導連線追蹤讓封包繞過主機防火牆規則；**Vim 9.2.1611** 亦急修開檔即可觸發指令的 `CVE-2026-160591`。在 GitHub Trending 方面，除了持續霸榜的 `Agent-Reach` 外，由開發者 thisnick 以 Rust 打造的 MIT 授權開源專案 **`Agent WeChat`**（約 2,800 星、1,300 forks）28 日備受關注——它將微信封裝成桌面端、`wx` CLI、HTTP/WebSocket API 與 **OpenClaw AI 代理外掛**，成為開發者研究「如何讓 AI 直接操作真實通訊軟體」的熱門實驗樣本（惟官方提醒非官方客戶端仍有封號風險）。",
+      "sources": [
+        {
+          "name": "Tom's Hardware（Anthropic disables hidden Claude Desktop 'Umber Finch' device-inspection test）",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+        },
+        {
+          "name": "Unite.AI（LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop 20.3155.2）",
+          "url": "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/"
+        },
+        {
+          "name": "explainx.ai（Agent WeChat: Open-Source WeChat Client With CLI, HTTP API and AI Agent Plugin）",
+          "url": "https://explainx.ai/blog/agent-wechat-open-source-wechat-client-cli-http-api-openclaw-agent-plugin-github-trending-december-2026"
+        },
+        {
+          "name": "Bitdoze（AI & Tech News Digest — Dec 28, 2026: BunkerBuster & Vim 9.2.1611）",
+          "url": "https://www.bitdoze.com/news/2026-12-28/"
+        }
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "id": "20261229-ai-1",
+      "tag": "AI 代理雲端資安 · Mistral AI Vibe 沙盒遭駭入侵、GitHub 原始碼與 Token 恐外洩",
+      "title": "Mistral AI 證實 Vibe 雲端寫碼沙盒遭外部駭客入侵！系統憑證被竊恐曝光客戶 GitHub 原始碼與密鑰，延遲七週通報且「日誌早已過期無法鑑識」敲響代理安全警鐘",
+      "body": "**攻擊者持系統憑證直入雲端沙盒，7 天稽核日誌過期成破案死角**：法國 AI 巨頭 **Mistral AI** 28 日向多家資安媒體證實，公司已於耶誕夜緊急通知受影響用戶，坦承一名身分不明的入侵者在 **11 月 3 日至 4 日**利用竊取的「系統憑證（System Credentials）」，未經授權存取 **Vibe Code 與 Vibe Work** 助手所使用的短期雲端隔離沙盒（Sandboxes）。由於企業開發者在啟用 Vibe 雲端寫碼代理時，沙盒會被授予作用域權限的 **GitHub Token** 以便複製私有儲存庫、推送提交與開啟 PR，因此凡於該兩日建立且處於啟用狀態的沙盒，其內部複製的客戶專有原始碼、上傳檔案、環境變數密鑰及對話紀錄皆可能已被讀取。\n\n儘管 Mistral 強調團隊在數小時內即阻斷存取、撤銷被盜系統憑證並關閉所有受影響沙盒，且暫無證據顯示外洩 Token 被用於竄改儲存庫，但整起事件仍暴露兩大致命破口：首先，Mistral 從 11 月初事發到 12 月 24 日通報相隔近**七週**；其次，由於 GitHub 的 Git 事件稽核日誌預設僅保留 **7 天**，當客戶收到通知想回頭排查時，數位鑑識證據早已灰飛煙滅，迫使所有用戶必須假定沙盒內一切憑證已外洩並全面輪替密鑰。",
+      "sources": [
+        {
+          "name": "BleepingComputer（Mistral AI discloses breach, asks Vibe sandbox users to rotate credentials）",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        },
+        {
+          "name": "Aviatrix Threat Research（Mistral AI Vibe Sandbox Breach 2026: Customer Code & Secrets Exposure）",
+          "url": "https://aviatrix.ai/threat-research-center/mistral-ai-vibe-sandbox-breach-2026-customer-code-secrets-exposure/"
+        }
+      ]
+    },
+    {
+      "id": "20261229-ai-2",
+      "tag": "AI 前沿推理與開發工具 · OpenAI 2,478 頁《完整 BSD 猜想證明》＋ Codex Cloud 預覽 iOS App",
+      "title": "OpenAI 未公開模型端出 2,478 頁《完整 BSD 猜想證明》幾乎撐爆 MIT 384GB 記憶體驗證機！Codex Cloud 同步上線「瀏覽器免 Xcode 即時預覽 iPhone／iPad App」",
+      "body": "**千禧年數學難題再進擊：8 篇 2,478 頁手稿獲 MIT 數學家現場跑程式交叉驗證**：就在宣稱攻克價值百萬美元的 **Birch and Swinnerton-Dyer（BSD）猜想**特定條件一週後，OpenAI 科學家 Dan Roberts 於 27 日透過 GitHub 更新數學研究庫，公開宣稱其旗下一款尚未命名的未公開模型已完成「**完整強版 BSD 猜想**」證明。這批標註日期為 12 月 25 日、未經同儕審查的「原始研究資料」涵蓋 **8 篇論文、總計高達 2,478 頁**；麻省理工學院（MIT）數學家 **Andrew Sutherland** 27 日隨即下載其電腦可驗證版本展開外部檢查，由於驗證樹極為龐大，兩套驗證程式並行運作時甚至險些把一台 **384 GB 記憶體**的工作站撐爆。截至週日最新回報，**88 項檢查中已有 70 項順利通過**且尚無任何項目失敗，最後兩個最吃資源的主定理仍在運算中。\n\n**Codex Cloud 跨足行動端預覽；OpenAI 探討以「困惑度」替 AI 能力設速限**：在工程工具線，OpenAI 28 日宣布為雲端寫碼代理 **Codex Cloud** 加入**即時瀏覽器預覽 iPhone 與 iPad App** 功能，讓開發者無須開啟本機 Xcode 即可在網頁端建置並互動檢視 iOS 介面原型（若要裝入實體 iPhone 仍須開發者帳號憑證）。同日研究團隊也引發《TechCrunch》關注——OpenAI 正探索利用「困惑度（Perplexity）」作為替前沿 AI 設下「安全速限」的指標，但多位安全研究員警告此法在對抗式提示下仍存在明顯盲點。",
+      "sources": [
+        {
+          "name": "Maccus（OpenAI claims full Birch and Swinnerton-Dyer proof — 2,478 pages）",
+          "url": "https://maccus.fr/en/openai-full-bsd-proof/"
+        },
+        {
+          "name": "The Next Web（OpenAI's Codex Cloud can now preview iPhone apps in a browser without Xcode）",
+          "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+        },
+        {
+          "name": "TechCrunch（OpenAI thinks perplexity could help put a speed limit on AI — researchers see blind spots）",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ]
+    },
+    {
+      "id": "20261229-ai-3",
+      "tag": "AI 商業落地與安全反噬 · 200 萬散戶用 AI 代理炒股反虧／AI 寫碼留漏洞潮／按次分潤授權崛起",
+      "title": "彭博揭四大券商逾 200 萬散戶靠 AI 代理炒股「交易更頻繁卻易追高套牢」；TechCrunch 警告 2027 年企業將為 AI 程式碼安全漏洞還債；Google、Amazon 試行「按 AI 引用貢獻度計費」內容授權",
+      "body": "**散戶 AI 投資代理掀交易狂熱卻暗藏追高陷阱；2027 年恐迎「AI 寫碼漏洞清理潮」**：彭博社 28 日披露，**Robinhood、SoFi、Webull 與 eToro** 四家零售券商今年已有超過 **200 萬名客戶**（約占總客戶數 6%）採用旗下 AI 聊天機器人與交易代理工具。數據顯示這批用戶的下單頻率明顯高於傳統散戶，替券商貢獻可觀手續費，但報酬未必更佳——亞特蘭大一名科技業產品經理年初投入 3 萬美元照 AI 策略操作一度大賺逾三成，卻在 7 月晶片股急跌時因 AI 誘導追高而回吐全部獲利並倒賠本金退場。同樣的反噬也出現在軟體開發端：《TechCrunch》28 日報導警告，經歷 2026 年初裁員與全面導入 AI 寫碼後，2027 年工程師的工作重點恐將變成修補 AI 大量產出的安全漏洞——如同資安公司 28 日才剛揭露駭客利用 **`React2Shell`** 漏洞攻陷一家土耳其企業的開源 AI 閘道器 **LiteLLM**，直接偷走主密鑰並開出額度高達 **100 萬美元**的盜用虛擬金鑰。\n\n**AI 內容授權告別「一次買斷」，轉向依 RAG 回答貢獻度計價**：另一方面，AI 產業與新聞出版商的版權商業模式在 2026 年底迎來關鍵轉折。根據《Digiday》28 日彙整的授權評析，談判重心已從單純買斷歷史資料庫訓練權，轉為對「AI 回答個別問題時所檢索引用（RAG）的即時價值」定價：其中 **Amazon** 與英國出版商 Reach plc 簽訂依內容使用量計費合約、**Google** 開始測試按單一新聞來源對 AI 生成答案的貢獻比例分潤、路透社擴大向自建企業內部 AI 的機構授權，而 **Apple 與 Anthropic** 今年亦同步加入新聞內容採購行列。",
+      "sources": [
+        {
+          "name": "e南洋／彭博（Robinhood 等四券商逾 200 萬散戶使用 AI 投資代理，交易暴增反易追高虧損）",
+          "url": "https://www.enanyang.my/news/20261228/Finance/1499712"
+        },
+        {
+          "name": "TechCrunch（AI's gift to workers in 2027 could be more security holes to patch）",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "name": "Dark Web Informer（Hackers Use React2Shell to Steal LiteLLM Master Key with $1M Budget）",
+          "url": "https://darkwebinformer.com/hackers-use-react2shell-to-steal-litellm-and-ai-provider-keys/"
+        },
+        {
+          "name": "TMCnet / Digiday（AI Content Licensing Expands Beyond Model Training in 2026）",
+          "url": "https://insight.tmcnet.com/insight/ai-content-licensing-expands-beyond-model-training-in-2026-my7qmtgr"
+        }
+      ]
+    }
+  ],
+  "longform": [
+    {
+      "id": "20261229-lf-1",
+      "tag": "總體經濟與貿易政策",
+      "title": "《Trump's tariff report card: It's ugly》",
+      "body": "美國外交關係協會（CFR）國際經濟主任 **Benn Steil** 於 12 月 28 日在《華盛頓郵報》發表年末重量級長文，配合互動圖表全面體檢川普全面關稅政策的實際成績單。文章開宗明義指出，經過一整年的全面性關稅實踐，這份政績在兩大核心承諾上均告失敗：**既未能壓低美國消費者物價，也未能喚回製造業就業復興**。\n\n作者以宏觀數據拆解關稅對美國供應鏈與終端通膨的傳導機制：進口中間財成本上升迫使美國本土製造商承受更高投入成本、削弱出口競爭力，同時推升核心物價黏性（這也正是聯準會本月被迫逆勢升息 1 碼至 4%–4.25% 的遠因之一）。隨著民主黨即將於 2027 年初接掌國會，這篇體檢報告為明年華府圍繞關稅授權、晶片管制與製造業補貼的政策路線之爭提供關鍵的實證對照。",
+      "sources": [
+        {
+          "name": "The Washington Post（Benn Steil 全文：Trump's tariff report card: It's ugly）",
+          "url": "https://www.washingtonpost.com/opinions/interactive/2026/12/28/trump-tariffs-have-not-lowered-prices-or-revived-manufacturing/"
+        }
+      ]
+    },
+    {
+      "id": "20261229-lf-2",
+      "tag": "台灣能源安全與轉型戰略",
+      "title": "《「35×55」走出初級能源謬誤：以電氣化強化台灣能源安全》",
+      "body": "台灣氣候行動網絡研究中心總監 **趙家緯** 於 2026 年 12 月 28 日晚間（刊載日期 12/29）發表的深度政策長文，直指台灣能源安全討論長期陷入「只顧供給端分散進口來源與擴建油氣儲槽、卻忽略需求端電氣化」的初級能源謬誤。文章指出，今年爆發的荷姆茲海峽危機已殘酷暴露台灣高達 **94.6% 進口能源依存度**的致命脆弱性；而國際能源署（IEA）《世界能源展望 2026》更證實，若全球於 2035 年將電氣化率提升至 35% 並拉高低排放電力占比，燃料進口支出占全球 GDP 比重可從 2.3% 大幅降至 **0.6%**。\n\n作者進一步結合經濟部能源署《2025 年能源平衡表》與央行綠色金融網絡（NGFS）第五階段模型推估台灣各部門減碳情境，呼籲台灣不應僅停留在跟風回應 COP31 的「35×35」全球倡議，而應正式將 **「2035 年終端用能電氣化率提升至 55%」**訂為淨零轉型與國家能源安全的共同核心指標，優先推動鋼鐵與石化製程電氣化及運具全面電動化。文末點出關鍵洞察：唯有在終端消費側大幅提升電氣化效率並以本土再生能源替代進口化石燃料，台灣才能在 AI 算力與半導體用電持續成長的同時，真正讓整體初級能源需求與對外進口依賴雙雙下降。",
+      "sources": [
+        {
+          "name": "TCAN 台灣氣候行動網絡（趙家緯全文：「35×55」走出初級能源謬誤：以電氣化強化台灣能源安全）",
+          "url": "https://tcan2050.org.tw/35x55_electrification/"
+        }
+      ]
+    }
+  ],
+  "deepdive": [
+    {
+      "shortTitle": "美軍空襲古巴與全球避險震盪",
+      "title": "F-35A 投下 32 枚炸彈空襲哈瓦那、古美終結 11 年邦交：1961 年以來首次直接動武背後的門羅主義 2.0 與金融市場重估",
+      "subtitle": "為何華府在封鎖古巴燃料一年後突然在年終發動精準空襲？當《經濟學人》質疑美方拿不出說服力的威脅證據、聯合國直指違反國際法，這場加勒比海突襲如何牽動美元、日圓 163 關口與台海地緣敘事？",
+      "background": "在經歷對古巴長達一年的燃料封鎖與嚴重經濟人道危機後，美軍於古巴當地時間 12 月 28 日凌晨 3 時 10 分派出 4 架 **F-35A** 戰機，對哈瓦那港海軍造船廠與軍事設施投下 **32 枚 GBU-39** 小直徑精準炸彈。這是自 1961 年豬玀灣事件以來，美國對古巴本土發動的最直接軍事打擊。事實上，民主黨領袖 Hakeem Jeffries 27 日才公開警告白宮勿對古巴動武，隔日凌晨美軍便已行動，且完全未事先知會或徵詢即將改朝換代的美國國會。\n\n雖然華府公布的照片試圖證明當地正在製造攻擊美國的無人機與飛彈，但《經濟學人》、《紐約時報》與《衛報》軍事分析師均高度懷疑照片中簡陋無人機能對美國本土構成實質威脅，更普遍解讀此舉意在對已陷能源困境的哈瓦那政權施加極限心理震懾、試圖逼出內部裂痕甚至政權更迭。",
+      "response": "古巴總統迪亞斯-卡內爾第一時間否認對美構成任何威脅，隨即宣布**斷絕與美國外交關係並驅逐美方外交官**，終結 2015 年以來維持 11 年的復交體制。美國總統川普則在海湖莊園記者會上表示美古仍保持某種接觸，卻強硬指控古巴「遭外國勢力利用作為對美間諜與威脅基地」，並威脅若哈瓦那報復將遭到「從未想像過的毀滅性反擊」。\n\n國際社會幾乎一面倒表達譴責與憂慮：聯合國秘書長古特雷斯直指行動「違反國際法」；中國外交部強烈譴責美國對主權國家動武；俄羅斯、巴西、墨西哥與伊朗同步聲援古巴；僅部分南美右翼政府表態支持。在美國國內，即將執掌眾院的民主黨領袖 Jeffries 痛批此舉是「未經授權的魯莽軍事冒險」，預告明年 1 月新國會開議後將透過撥款與戰爭權力法案進行制衡。",
+      "impact": "**1. 傳統避險資產出現「美元獨強、金幣雙殺」的流動性異象**：與過往地緣衝突推升黃金與加密貨幣不同，28 日全球市場面對美股高檔震盪與聯準會仍處 4%–4.25% 升息壓力的環境，資金第一時間選擇**回流美元現金避險**，導致黃金期貨下跌 1.06% 至 3,607.90 美元、比特幣大跌回測 48,100–48,271 美元區間（連同微策略暫停買幣與加密貨幣遭量子破密討論壓力一併發酵）。\n\n**2. 美元兌日圓衝破 162.89 逼近干預警戒線，壓縮亞洲央行空間**：避險美元買盤結合日銀 12 月升息會議摘要「未能承諾更積極緊縮路徑」，推升美元兌日圓 28 日觸及 **162.89**（近 5 個月新低），東京當局隨時可能第三度出手干預匯市；美國 10 年期公債殖利率亦維持在 **5.04%** 高位，使台股等亞股封關前仍得承受利率與匯率雙重牽制。\n\n**3. 美國「先發制人單邊主義」的外溢示範風險**：華府在缺乏充分證據與聯合國授權下直接轟炸鄰國港口，不僅讓中俄獲得在聯合國反制美國道德制高點的彈藥，外交智庫 CFR 亦警告「習近平與北京正密切觀察華府的單邊武力門檻」，為 2027 年印太與台海灰色地帶衝突增添新的法理與戰略變數。"
+    },
+    {
+      "shortTitle": "長鑫除名 1260H 與星國起訴輝達案",
+      "title": "長鑫存儲（CXMT）獲美軍移出 1260H 黑名單、新加坡刑事起訴 Megaspeed 輝達晶片案：華府科技戰的「司法退讓」與「盟友執法收網」雙軌變局",
+      "subtitle": "為何一邊是五角大廈不得不把中國最大 DRAM 廠移出軍企清單、重挫美光股價逾 4%；另一邊卻是新加坡法院動用刑事起訴幫華府封鎖 1.62 億美元輝達伺服器轉運網？",
+      "background": "2026 年 12 月 28 日，全球半導體與算力供應鏈在華府與東南亞同時出現兩起看似相反、實則彼此互補的重大政策訊號。在美國方面，國防部透過《聯邦公報》（2026-26493）宣布把中國最大 DRAM 廠**長鑫存儲（CXMT）**從第 **1260H 條「中國軍事企業清單」**中移除。長鑫存儲於 2025 年 1 月被列入該清單並於今年 8 月提起訴訟，國防部在文件中坦言是為了遵循哥倫比亞特區聯邦上訴法院今年 8 月 18 日在「禾賽科技訴國防部案」所立下的嚴格證據標準才被迫除名。\n\n同一天在亞洲樞紐新加坡，檢警正式在國家法院對雲端服務商 **Megaspeed International** 提出兩項刑事罪名，指控其與 Aperia International 共謀非法轉移 **576 台**搭載輝達（NVIDIA）晶片的伺服器（價值約 **1.6184 億美元**）並涉及處理犯罪所得；該案自 2024 年起由美方追查、迄今星國已起訴 7 家企業與 5 名個人，美國商務部亦已於上月將 Megaspeed 拉黑。",
+      "response": "資本市場對長鑫存儲除名反應劇烈——由於這意味著五角大廈承包商與跨國電子供應鏈在採購標準型 DRAM 時暫時卸下「軍企合作」的合規汙名（甚至傳出蘋果已測試長鑫記憶體），**美光（Micron）**28 日盤中應聲大跌逾 3%～4%，**威騰電子、希捷與 SK 海力士**同步收黑；台股大盤亦因法案與地緣憂慮震盪逾千點。不過美國國防部特別強調，此次移除「不影響未來依據補充事證重新列入的權利」，且商務部針對先進半導體製造設備的出口禁令、以及 2027 年 12 月生效的聯邦機構採購禁令依然有效。\n\n在輝達晶片走私案方面，星國法院批准將 Megaspeed 案延後八週至明年 2 月再審；而美國國會對輝達的政治壓力正持續升溫，民主黨參議員 Sheldon Whitehouse 已正式致函黃仁勳，要求說明輝達向 Megaspeed 及關聯公司銷售時是否動用美國外國來源收入稅務扣抵（三年累計達 85.9 億美元），讓輝達同時面臨出口合規與國內稅賦雙重檢視。",
+      "impact": "**1. 中國成熟製程記憶體鬆一口氣，全球標準型 DRAM 價格戰壓力浮現**：雖然長鑫存儲仍受商務部設備禁令限制難以快速跨入最尖端製程與 HBM，但移出 1260H 清單已大幅降低非美系品牌在消費性電子與 PC 採用中國 DRAM 的法遵摩擦，2027 年標準型 DDR4/DDR5 與中階模組恐面臨更激烈的價格競爭，對美光及部分台系記憶體廠毛利構成考驗。\n\n**2. 法院與行政部門拉鋸，促使美方改採「第三方刑事執法」**：禾賽科技與長鑫存儲接連在美國法院挑戰 1260H 清單奏效，顯示單靠行政黑名單容易遭司法推翻；相對地，隨著川普放行《2026 出口管制現代化法案》於元旦生效，加上新加坡動用本國詐欺與洗錢罪名重手刑事起訴輝達伺服器轉運商，未來「晶片追蹤＋盟友刑事起訴」將成為比黑名單更具威懾力的執法常態。\n\n**3. 台灣伺服器與雲端代工廠的「KYC 合規成本」躍升**：當檢調不僅追查晶片本身、更追溯雲端機櫃的最終買主與稅務申報關聯，台廠（包含組裝 AI 伺服器與在東南亞設廠的雲端供應鏈）在 2027 年必須把客戶穿透審查（KYC）與晶片序號合規追蹤內建為標配，否則極易捲入跨國刑責與美方連帶制裁。"
+    },
+    {
+      "shortTitle": "AI 代理沙盒外洩與安全治理生死線",
+      "title": "Mistral Vibe 沙盒遭駭、Claude Desktop `umber-finch` 爭議與納德拉的「緊急煞車」警告：2027 企業 AI 代理安全的三大生死線",
+      "subtitle": "當連 AI 巨頭自己的雲端沙盒都看守不住客戶的 GitHub 密鑰、PaperCut 零日漏洞已被 AI 攻擊鏈實戰利用、而 Anthropic 反制濫用卻反遭控偷掃 136 項本機數據，企業究竟該如何信任並部署 AI 代理？",
+      "background": "2026 年底最後幾天，三起同時引爆開發圈的事件共同揭開了「代理式 AI（Agentic AI）」最脆弱的腹部。首先是法國 **Mistral AI** 28 日證實，其 **Vibe** 寫碼與辦公助手的雲端沙盒在 11 月 3–4 日遭駭客持被竊系統憑證闖入，導致含有客戶 GitHub 私有碼與高權限 Token 的暫存工作區門戶大開，更誇張的是團隊延遲七週才通知客戶，且 7 天期滿的 GitHub 稽核日誌早已無法還原真相。\n\n幾乎同時，資安研究者在 **Anthropic Claude Desktop** 裡抓出隱藏加密二進位檔 **`umber-finch.bin`**（收集 136 項裝置數據），Anthropic 雖解釋是為了防堵帳號農場並於 28 日的 `20.3155.2` 版將其徹底刪除，卻重創開發者對閉源桌面客戶端的信任。而在攻擊面，**PaperCut** 28 日警告駭客已使用 **AI 生成的多步驟攻擊鏈**實戰利用零日漏洞；**React2Shell** 漏洞更導致企業 **LiteLLM** 閘道器主密鑰遭竊、被駭客開出 100 萬美元的算力帳單。",
+      "response": "面對科技巨頭一邊砸重金推銷企業代理、一邊頻傳安全事故的窘境，微軟執行長 **Satya Nadella** 27 日在 X 發表《A Golden Age for the Living》定調新治理框架，明確提出「**將 AI 模型與代理視為內部風險（Insider Risks）**」，主張代理的「智慧能力」必須與「執行權限」徹底分離，且所有權限控管、人類可讀操作日誌與「緊急煞車」都必須建置在模型之外的基礎設施層。\n\n工具與生態系端也迅速反應：OpenAI 一邊為 Codex Cloud 增加瀏覽器沙盒預覽功能、一邊測試以困惑度設限模型能力；Google DeepMind 則於前一日更新政策封鎖 Gemini 協助破解加密；Anthropic 亦展現罕見透明度，在社群反彈後 24 小時內將爭議模組全面下架並開放安全研究員使用 Claude 協助廠商搶先堵漏（如本次協助 PaperCut 找出攻擊鏈）。",
+      "impact": "**1. 「短期雲端沙盒＝安全」的迷思正式破滅，代理必配「短效憑證與獨立身分」**：Mistral Vibe 事件證明，沙盒雖能保護宿主機不被惡意程式碼破壞，卻保護不了沙盒內部為了運作而掛載的 GitHub Token 與 API Key。2027 年企業導入寫碼代理時，必須比照零信任架構，為每個代理指派獨立帳號、限定單一儲存庫最小權限並強制秒級或分鐘級短效憑證（JIT Token），且將稽核日誌留存期拉長至合規窗口之上。\n\n**2. AI 閘道器（LLM Gateway）成為駭客新金礦與資安高危區**：從 LiteLLM 主密鑰被偷、開出百萬美元額度的案例可見，集中管理多家模型 API 金鑰的代理閘道器已成為攻擊者眼中的「虛擬提款機」。企業除了須將閘道器置於內網與 MFA 保護之後，更應設定硬性帳單熔斷與異常速率封鎖。\n\n**3. 企業採購 AI 軟體的盡職調查（DD）轉向「可驗證透明度」**：Claude Desktop `umber-finch` 與 Linux `anacron` 潛伏一年的後門教訓，讓企業資訊長在 2027 年不再只看模型跑分，而會要求供應商提供完整的遙測清單（SBOM 與 Telemetry Disclosure）、第三方無後門審計報告以及「隨時一鍵切斷代理外連」的硬體／網路級緊急煞車機制。"
+    }
+  ]
+}
