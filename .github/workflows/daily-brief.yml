@@ -1,0 +1,91 @@
+name: Publish Daily Morning Brief
+
+on:
+  schedule:
+    # 23:00 UTC = 07:00 Asia/Taipei (UTC+8)
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '指定日期 YYYY-MM-DD（留空則使用台北時間今日）'
+        required: false
+        default: ''
+      model:
+        description: '指定 Gemini 模型（留空則使用 GEMINI_MODEL 變數或預設 gemini-3.8-flash）'
+        required: false
+        default: ''
+      force:
+        description: '若當日期數已存在，是否強制覆蓋重新生成'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-daily-brief
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Resolve target Taipei date
+        id: target
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            TARGET_DATE="${{ inputs.date }}"
+          else
+            TARGET_DATE="$(TZ=Asia/Taipei date '+%Y-%m-%d')"
+          fi
+          echo "date=${TARGET_DATE}" >> "$GITHUB_OUTPUT"
+          if [ -f "data/${TARGET_DATE}.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Edition data/${TARGET_DATE}.json already exists; skipping (set force=true to overwrite)."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install google-genai SDK
+        if: steps.target.outputs.skip != 'true'
+        run: pip install --upgrade google-genai
+
+      - name: Generate briefing JSON via Gemini API (Google Search Grounding)
+        if: steps.target.outputs.skip != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ inputs.model || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+        run: |
+          python3 scripts/generate_brief.py \
+            --date "${{ steps.target.outputs.date }}" \
+            --output /tmp/today_edition.json
+
+      - name: Validate and register edition
+        if: steps.target.outputs.skip != 'true'
+        run: python3 scripts/add_edition.py /tmp/today_edition.json
+
+      - name: Commit and push to main
+        if: steps.target.outputs.skip != 'true'
+        run: |
+          git config user.name "Morning Daily Brief Bot"
+          git config user.email "bot@morning-daily-brief.local"
+          git add "data/${{ steps.target.outputs.date }}.json" data/manifest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(edition): publish ${{ steps.target.outputs.date }} morning brief"
+          git pull --rebase origin main
+          git push origin main
