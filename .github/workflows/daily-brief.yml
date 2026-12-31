@@ -66,7 +66,7 @@ jobs:
         if: steps.target.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.model || vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ inputs.model || vars.GEMINI_MODEL || secrets.GEMINI_MODEL || 'gemini-3.8-flash' }}
         run: |
           python3 scripts/generate_brief.py \
             --date "${{ steps.target.outputs.date }}" \
