@@ -1,0 +1,275 @@
+{
+  "date": "2027-01-02",
+  "shortLabel": "01/02 (六)",
+  "fullDate": "2027 年 1 月 2 日 · 星期六",
+  "metrics": [
+    {
+      "label": "台股與匯市重點",
+      "val": "38,835.27 點",
+      "note": "元旦連假休市（1/4 開盤）。最新封關日（12/31）加權指數跌 240.64 點（-0.62%），全年大漲 9,871.67 點；台積電收 2,150 元（ADR 339.09 美元，-0.67%），1/14 召開法說會。三大法人當日賣超 214.14 億元（外資全年賣超逾 3.5 兆元創紀錄）；新台幣收 33.088 元（貶 3.8 分），寫 23 年最低封關價。",
+      "tone": "red"
+    },
+    {
+      "label": "美股與債市重點",
+      "val": "標普 7,265.61 點",
+      "note": "美股 1/1 元旦休市，1/4 恢復交易。最新收盤（12/31）道瓊跌 441.73 點至 49,520.78 點（-0.88%）、標普 500 跌 65.83 點至 7,265.61 點（-0.90%，1941 年以來首見年底連 4 個月收黑）、那斯達克跌 236.65 點至 24,493.17 點（-0.96%）；費半全年漲逾 31%。10 年期美債殖利率飆至 5.21%，創 25 年最高年底水準。",
+      "tone": "amber"
+    },
+    {
+      "label": "外匯與原物料重點",
+      "val": "布蘭特 $90.33/桶",
+      "note": "最新收盤（12/31）日圓兌美元收 162.76（全年貶 3.76%），逼近市場警戒的干預水位；黃金收每盎司 3,578.07 美元（+1.46%，全年回檔逾 17%）、白銀收 42.27 美元（+4.37%）。布蘭特原油單日暴漲 7.13% 收 90.33 美元（年漲約 48%）、WTI 收 80.87 美元（+5.91%），1/2 美以空襲伊朗恐進一步引爆下週開盤油價。",
+      "tone": "blue"
+    },
+    {
+      "label": "加密貨幣與市場焦點",
+      "val": "BTC $48,316",
+      "note": "2027 年開盤加密貨幣承壓，比特幣報 48,316.28 美元（24 小時 -2.0%），以太幣報 1,583.50 美元（-0.9%），Solana 報 59.71 美元（-0.1%）。市場雙重焦點鎖定中東美以空襲升級與美國第 120 屆新國會 1/3 開議後的反戰與關稅攻防。",
+      "tone": "teal"
+    }
+  ],
+  "leadNews": {
+    "id": "20270102-lead",
+    "tag": "頭條焦點 · 國際地緣與戰爭",
+    "title": "美以聯軍元旦重啟大規模空襲伊朗！投擲「炸彈之母」直擊核與革命衛隊據點，中東全面升溫",
+    "body": "在 2026 年 4 月脆弱停火維持數月後，美國與以色列於當地時間 1 月 1 日至 2 日凌晨發動新一輪大規模聯合空襲，美軍中央司令部（CENTCOM）宣布重啟「史詩怒火行動」（Operation Epic Fury），以方則稱為「真理盟約／真正聯盟行動」。**美軍 B-1B 戰略轟炸機與 MC-130 運輸機參與打擊，並投擲俗稱「炸彈之母」的 GBU-43/B 大型空爆彈（MOAB）**，重創伊朗伊斯蘭革命衛隊（IRGC）用來威脅航運的島嶼設施，美方據報亦打擊防禦森嚴的「十字鎬山」（Pickaxe Mountain）核相關設施；德黑蘭、馬什哈德與伊斯法罕等多城傳出爆炸，傳伊朗最高領袖穆傑塔巴・哈米尼（Mojtaba Khamenei）也成為鎖定目標，目前傷亡與狀況不明。\n\n美國總統川普於社群平台證實發動「現代軍事史上罕見規模的飛彈、空襲與無人機打擊」，並指控德黑蘭密謀暗殺美國總統及官員、加速研發化學武器（稱含氣溶膠芬太尼攻擊計畫），警告若伊朗攻擊區域能源設施將「同步遭到毀滅」。**伊朗隨即對以色列中部與北部發射多波彈道飛彈反擊，以色列關閉民用領空並啟動全國防空警報**；沙烏地阿拉伯表示攔截 5 枚彈道飛彈，美國駐沙烏地與科威特大使館均發布就地避難警報，駐約旦使館更將旅遊警示升至最高第 4 級「請勿前往」。",
+    "stats": [
+      {
+        "val": "GBU-43/B",
+        "label": "美軍首度於對伊行動投擲非核最強「炸彈之母」MOAB"
+      },
+      {
+        "val": "$90.33/桶",
+        "label": "空襲前夕布蘭特原油已飆升 7.13%，下週開盤面臨跳漲考驗"
+      },
+      {
+        "val": "4,300 萬桶",
+        "label": "Kpler 估計仍滯留於波斯灣內無法出口的伊朗原油規模"
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Times of Israel（US and Israel launch major airstrikes at Iranian leaders, weapons sites）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCZfoPkXqT3L4SOZnBYlSs7ffFwEA23olotP206qZOGXRyR-FN9rFd-at5pL5_fADAo55Nm-dMw2W0TJ6yO07eSYJ7XtZENbTPRd0GCpnGTkKC5SCIDb7lqJ3jAsDKlYz1tbEvGzBpOvkSABE="
+      },
+      {
+        "name": "Air & Space Forces Magazine（US, Israel Launch Large-Scale Airstrikes Against Iran）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDFR6q-CIDBnRD6LIU1JKKX41UEcdmCxNY_PRevgKmrLFaQTfxe0Du7I-pVHzkqO8nMJ6VQ7s9xL5LOZDB6pYRwd1Qb25tdvLTDWbZ7L62EM0IL0srxf9l7zC1DiWLZ_AR3vq9Jts0MuIbAtec8t3nGZN2PyAFXJa5AWdYPpkiMz3Db8DR8CVpysJH-wtLdbHVFdUqz6M="
+      },
+      {
+        "name": "The Hindu（U.S.-Israel strikes on Iran LIVE updates）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9yxURr6a8Ks7IzQujnQVd4oh7NF2eCB4PK2QyMbpVlv01rou-90Q0iKbuGWC40m4YEsZD1mFQkM3QjuDcN9J65E5VPFIQHhezxzvHZxUW1bSedXxDQuCZRRQxljsWqaqZqiVhXvuHqVy7rrjuL57V2M27rRgUn6Arp8HRPL_N_KzMiIBjyunKBiJFQRcD4hiGNmtXCCZBNKoLXuMEeKGxPZrkg37CrQ8lDotIsPMHymBi3rMLjCqv7ZS_IQ=="
+      },
+      {
+        "name": "U.S. Mission to Saudi Arabia（Security Alert: January 2, 2027）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgudtnEpS0ZS1fOSGBUljpglPqEr2lstQIVsNoSmnIBVRvTgBoI0E0B91-ba8wTUFSS3PxBF1DP78Rho4cHHWvIGyhHrTXIjf5LDv91kTBYCMTwVK3bYTbcvQar5lKAXMU_zSELQ6bZjaOe-8uVysyoNwP6u3CnsENnVMVqW7qfokvy82K55JCg=="
+      }
+    ]
+  },
+  "sideNews": [
+    {
+      "id": "20270102-news-2",
+      "tag": "台灣政經與財經 · 元旦談話與政策",
+      "title": "賴清德元旦談話駁川普「台灣屬中國」：台積電赴美證明台灣就是台灣，2026 GDP 估衝 13.28%",
+      "body": "總統賴清德 1 月 1 日發表主題為「以實力守護和平，以繁榮照顧人民」的 2027 年新年談話，針對美國總統川普日前稱「台灣是中國的一部分」及半導體描述作出正面反駁，直言「川普對台灣半導體產業的描述基本上並非事實」，**台積電赴美投資正足以證明「台灣就是台灣，中國就是中國」，台灣製造與中國製造絕不可混為一談**。適逢 2027 年中共建軍百年與香港回歸 30 周年，賴清德強調「香港經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾」，並重申兩岸互不隸屬。\n\n經濟與民生方面，賴清德指出 **2026 年台灣經濟成長率預估達 13.28%、全年商品出口突破 9,000 億美元創新高**，提出 AI 新十大建設（每年 250 億元挺百萬家中小微企業導入 AI）、均衡台灣（中央挹注地方經費估 1.3 兆元創新高）、國防、社福等六大方向；另行政院推動 0～18 歲每月 5,000 元免稅兒少成長津貼已元旦上路，1 月 4 日至 8 日分流開放登記。同時，副總統蕭美琴亦感謝川普簽署《豪豬法案》加速對台軍售程序及《2026 年 NASA 授權法案》。",
+      "sources": [
+        {
+          "name": "中央社（總統：台積電到美國投資足以證明台灣就是台灣）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBLH8gNx7VjHWlVRGSopX6UkW84_vQqfpzDPoxyYLTLbVTIB8VstR51cZf2BPqsw_2Ke7DuDjxBfx_fKx0d_HoBFhLUHwmD0JI7-c6lfVcT63vej3ospM86Nw-8zH4VdbkJRmZj8ZCw=="
+        },
+        {
+          "name": "聯合新聞網（指川普涉台說法非事實賴總統：台灣就是台灣）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsuwFrHu_kuxLfvxCbjtIgzcu6DpdxS_YA6uZFoXneVtyaejY3mB15QMOCW_yilYuWgQaqQlMKPdJeAGcfVVYx0pdIkMn9507G_buVyWNEnEoUE49UaKJC8Y_uKwE="
+        },
+        {
+          "name": "台灣華報（1160102《今日國內重點新聞》）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE61u7ARts7jfNHnXsNrTrmFWzYMgz5FyVJx0on42ERYno_OSCyzvWbt0YoJd_IXibQ-_uuoKU2VHWLOcBqbKj4XtQZrsbzx6iFDMC0_vRixAHXopBsCMWQt3w_iYqNx8WQnAoM7Jh6QUdwlhHgBRv50g=="
+        }
+      ]
+    },
+    {
+      "id": "20270102-news-3",
+      "tag": "國際焦點與產業 · 美國國會變局",
+      "title": "美國新國會 1/3 變天！準議長傑佛瑞斯公布首百小時議程：立法終止伊朗戰爭、推翻川普關稅",
+      "body": "在去年 11 月期中選舉奪下眾議院多數後，美國第 120 屆新國會將於週日（1 月 3 日）開議。眾議院民主黨領袖、準議長傑佛瑞斯（Hakeem Jeffries）於元旦正式公布眾院新規則方案與「首百小時議程」，針對川普當日重啟伊朗空襲，**矢言下週一開議即推動具約束力立法以終止「伊朗的選擇性戰爭」，並預告於 1 月 5 日（週二）表決古巴戰爭權力決議**，同時鎖定推翻共和黨削減醫療補助（Medicaid）法案及撤銷高成本的川普關稅。\n\n民主黨發布的新規則方案亦包含強化廉政條款，**明令禁止國會議員與幕僚交易預測市場（Prediction Markets）合約**，並允許新手父母遠端投票。白宮幕僚長史蒂芬・米勒（Stephen Miller）隨即反批反戰提案，宣稱解密情報顯示伊朗企圖暗殺美方官員；然而，外界分析即便法案在兩院過關仍面臨川普否決門檻（須三分之二推翻），但民主黨掌握眾院撥款大權，勢必透過預算手段牽制白宮戰事與財政政策，為 2027 年初美股與美元資產添增政治不確定性。",
+      "sources": [
+        {
+          "name": "Hakeem Jeffries Official Press Release（House Democrats Unveil New Rules）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ3yYph5MGq89u8HO-s7BlPAYukkuxuBRqhdpfH-wRB3Auxhb6lwM8cE3qtBxOtGGou3IBSl155Y5epgJ7FBnRI1ON27lHnecb1O7xi-LJxRmqiFlsPntPot0qxtWAeED-qJvqBZ-Y8-a30lRMHF-WA6PLhoCHo1bMC8="
+        },
+        {
+          "name": "House Foreign Affairs Committee（Meeks: New Year, Same Trump Failures）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqw5HIvY2vJB-v7ZwqrvF2qEnDIuofsWz8Gt2ezLiaP2z__ZsRAPdSlUf9UDZrpXUNzLucXpa1Tr-eLBLLCIpTtgiJlUrA2UtqHO7aKfdD_z5qUqpszr-UVI5dEMG2B_ZQdvAi_mpy8biOHlK7blFGDGvlGv_SyfKcblVmw_9jCOEYRLxrnKX-0o2w"
+        },
+        {
+          "name": "Around Prague（Congress News Today, Jan 1, 2027）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0TJGwscoxfSwyrodEMHXgIU7TkYCvQGCX64bsaa5CkiZ3BfE6Zs-tuN9vjCvN7QPeAqvPuHxD7faJWJfUxbSv-u4Oc3lizKU56nQiXNiz6eoDrdMrzsaRu2_fJc-nPwY0oXpvbEaifzFmHrNrXg6G_puW-J26BB-17k-D5heHcyG0GFl_QKRevRrBNg5GeEaPQW2wRlPZy8dszaJCZKoKNSQaqkH5xg=="
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "id": "20270102-soc-1",
+      "tag": "X 熱門話題 · AI 生態與職場論戰",
+      "title": "「預付 10 萬美元買 Claude 卻被擋」爆紅 410 萬瀏覽！貝佐斯 AI 週休四日說再掀熱議",
+      "body": "除了中東空襲洗版 X 平台外，科技圈瘋傳一則極具戲劇性的貼文：研究員反映自己**預付 10 萬美元採購 Claude 算力，卻在一個月後因研究提示詞被系統片面封鎖**，貼文衝上 X 熱門第一並累積逾 410 萬次瀏覽；令人意外的是，僅僅 7.5 小時後，OpenAI Codex 主管便公開回覆「check your DMs」火速搶人，引發全球開發者熱議「當雲端模型巨頭可隨時修改安全邊界，研究者還能信任誰？」。\n\n與此同時，亞馬遜創辦人貝佐斯（Jeff Bezos）先前受訪預測 **AI 生產力將使「一週工作三天」及單薪家庭成為可能，甚至未來會「很難雇到人」**的觀點，在 2027 年元旦再度被《Fortune》重刊並登上熱搜。然而網友紛以「亞馬遜近年已裁撤約 3 萬個企業職位，卻同步規劃逾 2,000 億美元 AI 資本支出」進行強烈對比，點出科技巨頭樂觀預言與白領就業焦慮間的巨大鴻溝。",
+      "sources": [
+        {
+          "name": "HTX（Paid $100K for Claude and Got Refused? OpenAI Slid Into His DMs）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE93dM53hqPFXRAHnVknmiGeEXqkLrKGAjysjNjExI6QRfuLwvlV1pO1NuwmPm-LRqPgWO3mGhk_i1EssUlPke8dexByrqLJ24WtznQTsoT_SKEJu3-NmHrIQkwb63vBON1Tbn1aE5tDTy22WoHNS8SsDo9zRH8lsRHzFyQAQWkJI06_3B6iGh7_MTbRwYPNw7O2FdRT7qCA9wBeA=="
+        },
+        {
+          "name": "Fortune（Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUA12yX3oG11FPBZbcf7_aun01Ekj6jC6xxOI4XfrgGO-VzZNemH0wBdYWvaF_9EP5XUwyIgcL55QkwxVaPBzdVlOtc5WLdkSAH-mYrtvdXLV5YpazppdVICZKCtLSJq-TEJbApJnJK97Oerv5HdDtCgWNSqYCuEQjfXW1kTnAt8FT8sh_LRt7S4ujUjZmzRpYg_ys_V3Nbq7K5uGig-GlKk0V4wxED7OJ9I_djFEugdioqWk9I2tPG6NTKIXBA_N-3SLsYyVY"
+        }
+      ]
+    },
+    {
+      "id": "20270102-soc-2",
+      "tag": "微博熱搜 · AI 娛樂與跨年奇觀",
+      "title": "「主持人、演員、觀眾全是 AI」霸榜微博熱搜！鄧超乘直升機喊話澄清「我沒瘋」",
+      "body": "2027 年開年第一天，詞條**「#安徽衛視跨年主持人演員觀眾都是AI#」強勢衝上微博熱搜**。該節目係安徽衛視轉播愛奇藝出品的《納逗 Pro 2026-2027 跨年晚會》，不僅由蘇軾、李清照等歷史人物擔任主持、后羿與阿波羅同台合唱，甚至連台下觀眾皆為 AI 生成面孔，並經家屬授權數位復活已故藝術家單田芳與游本昌。雖標榜省時省力，但部分畫面出現「五官扭曲、角色撞臉、動作違背常理」的明顯瑕疵，引發中國網民兩極論戰，不少人直呼「科技狠活太嚇人」。\n\n另一娛樂霸榜熱詞則是**「#鄧超瘋了#」**：中國藝人鄧超在湖南衛視跨年晚會以直升機吊索從天而降，全開麥連唱三首並滿場飛奔高喊「I can fly」，誇張又極度投入的風格引爆截圖狂歡。鄧超於 1 月 1 日凌晨緊急發文笑稱：「等等！我沒瘋！本想送大家一份大礼，我緩緩⋯⋯」，展現跨年娛樂流量密碼。",
+      "sources": [
+        {
+          "name": "聯合早報（中國AI跨年晚會節目主持人演員觀眾都是AI）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl21twdnHS-daOGBfkC5_sZA0gSkrlNr8vEPtQLA1qDOjbIRWtDE---IKm7qSYZ6RhqmK73YjDnYx3bDrDmPRz3eHyerCLoU9KlOjYJ2jwRWVhe0phSwgvYClxTXPTxQpHfI11zc-qLQ2vFhvSRllxg=="
+        },
+        {
+          "name": "新浪新聞（「鄧超瘋了」衝上熱搜，凌晨發文回應）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2CtlbY1A6kVb6qfSnozY0ZEZ0U19QBO8A5bCTWpsOR3m9iw1mvt1aVlYlL4bqWyICsMpdUcckinSVMEV-OI47ndQA8ASyHiWxfMZKO4HY2oVTb2S95V6K6qHhxI4re2-FcIUqmOLnYfzkFLQe1ze8UWovtY3CpSCJlROZwPPkbqbsA6PTsRqRccDIUJKhQ0UzTgJ3sCpvgBNAJWeL89eq_gn6OV7potxtC3K_OLAxhNmQGYpBOCcE7f3rBJhjyEuGBQokCFpqcwhMmLZ78fjVxnB1NQCzyYFbdAteseT2W44eKnNBKOMpsKx24gxHxTWXnb0H3ihUFouWVFwciTD05v3atgymfF_DHgYtS5Ht1sainUsVtaZry3SqJxM6m1AC8qlMEpsuzBRiDI111Xbr56syTaqBj05RwDcSl-7CJv9vJgLrTRifax3g3cChiaM65k38--O2JDM06A=="
+        }
+      ]
+    },
+    {
+      "id": "20270102-soc-3",
+      "tag": "GitHub 與開發者社群 · 開源 AI 代理",
+      "title": "Agent 基礎設施全面洗版 GitHub！OpenAI 數學庫破 2.2 萬星，開發者熱議「驗證瓶頸」",
+      "body": "根據 2027 年 1 月 2 日 GitHub API 實時熱度排行，開源圈動能最快飆升的專案**幾乎全數由 AI 代理（Agent）基礎設施壟斷**，涵蓋編排執行期（Orchestration）、控制平面、記憶層與資安技能包；前六強依序為 `mattpocock/skills`、`BaaRai/ARTEX`、`BitterSecurity/Decepticon`、`0x0funky/agent-sprite-forge`、`firecrawl/firecrawl` 與 `opendatalab/MinerU`，反映開源社群已從單純的對話介面全面轉向「自動化代理工具鏈與攻擊／防禦技能模組化」。\n\n與此同時，程式碼品質分析平台 jscpd 針對近期 297 個熱門儲存庫的統計指出，TypeScript 專案程式碼重複率中位數僅 2.91%，優於 Python 的 3.84%。而在學術開發者社群，**容量達 1.7 GB、逾 22,950 星的 `openai/math` 儲存庫**成為最大焦點，開發者與數學家紛紛警告：AI 自動化產出百萬行 Lean 程式碼與龐大證明的速度已遠超人類審查能力，2027 年科研瓶頸將從「生成答案」轉向「獨立驗證與防止形式化陳述漏洞」。",
+      "sources": [
+        {
+          "name": "Top 10 AI Repos Exploding on GitHub（January 2, 2027 API Snapshot）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEApYwFpo0zW4kA_Qvkv_a3mAUJ_NBaPPPfuQNmYrhI8vUsdcmviLQmBf1ey1s5ez1mOAoQz_gMiLDnq2ojcuVOLGv2iqlkMcn4UaGAPsiUR784MF8kqpkHyV3KNhA5Sl6t"
+        },
+        {
+          "name": "jscpd（Trending Repos, Analyzed — January 1, 2027）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiwh0Hjw4EltbSd5z4N768pQNLTw1GmYK_gO4rQHVioMKqsWNvKDgvp63MpAo45yQfgJ-FgtqHQP3Rx-DVbJUm0yrdZbf-X3kqPKctmx1wbg=="
+        },
+        {
+          "name": "Henry Lõiv（OpenAI github.com/openai/math: Lean Proofs Fact-Check 2027）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4sh_QgIn7q4yn-78ocCFVi8Lm9X2RUBam13RaApe4-KQB-HJDsgmgyvLG_JXQCkryah_BPVWGUfgXiZmCvYoBv3OIZPsgnl8BguXq27tfcuul_3STl7PajnXMSCDJkQCsT14PX0cdkHi50EPOr-RRhXVJLjhW_M5ESxdF5Q=="
+        }
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "id": "20270102-ai-1",
+      "tag": "AI 科技動態 · 監管法規",
+      "title": "紐約與伊州 AI 安全法元旦正式上路！六大巨頭強制登記，重大安全事故須 72 小時通報",
+      "body": "美國州層級 AI 監管邁入強制執法時代！紐約州《負責任 AI 安全與教育法》（RAISE Act）與伊利諾州《AI 安全措施法》（AISMA）於 2027 年 1 月 1 日同步生效。紐約州長霍楚（Kathy Hochul）證實，**Anthropic、Google、Meta、微軟、OpenAI 與 SpaceX Super Intelligence（原 xAI）六大前沿模型開發商皆已完成登記**。凡訓練算力超過 10 的 26 次方次運算且年營收逾 5 億美元之大型開發商，須公開安全框架並定期提交季度災難性風險評估。\n\n法規最受矚目的是嚴格的通報時限：**一旦發生模型遭竊取篡改致傷亡、失控或欺騙開發商逃避監管等重大事故，企業須於 72 小時內通報州政府（大幅嚴於加州的 15 天），具迫切人身傷亡風險更須在 24 小時內通報**；初犯最高處 100 萬美元罰鍰，累犯最高 300 萬美元。伊利諾州法案更預告 2028 年起強制第三方稽核與公開風險緩解計畫。不過分析也指出，紐約事故報告暫屬機密且免於資訊公開，首份官方彙總報告要等到 2028 年才會對外發布。",
+      "sources": [
+        {
+          "name": "CBS News New York（New 2027 laws in New York address AI）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFopfmKPC-JQKJlknGsnGO0hw05_QjnFaJE3k1DKr_KdhEbvOF5K1R-MyRu4w_yyElv4UWdWn3PEacR0pDkP3Rbr-GiZnOsw-8232kCdoVOOoeId0bU72yTafjX9PLxhaBbN-uWO89y8dwnGFd1R-0CdvQ="
+        },
+        {
+          "name": "TNW（All six big AI developers join New York's register as public reports open）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw-ZaYRUnmPNvCpi3LS-8LYwc5w8r4cEl0uFCJC0J1xPdJGz9Bkhawu97G27FAhAddFiypVPGtyebUXRFKV3SMzKqhUSj7nqdQiPKyLE64Bad_-MQDSr4MDSrDZMquxWPbLVWXwEbxZ1-FJDt30fh06Br90DdYkgTefeMfB7LZg-h3yhE="
+        },
+        {
+          "name": "Traders Agency（New York's RAISE Act & Illinois AISMA Take Effect）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVnREvDQpiCFqn_xKaRpvb7ElkjnXPM_4uUWJuVSBf9S6kePG6ZE6msZxHQ5lNKlo70pFG5s2rm2TbESL5XddmBdTkoiH7Z0OzSNGTwBcDZpZFl5B2FJAn-DdXn7CouqIUhsHBjDgJgr_aDTlViwx0CxutPZDNrSHQMSgtI9h1TwLY6M9VvMZXObV5nVYGceDHiRkI3j9XySux76qop_MLJ-Vd2a6pfzo11M8lSkcb1zA84fFX1EJhkx8ROo="
+        }
+      ]
+    },
+    {
+      "id": "20270102-ai-2",
+      "tag": "AI 科技動態 · 前沿科學研究",
+      "title": "OpenAI 跨年夜拋 55 篇數學與物理手稿：宣稱挑戰宇宙審查假說、解出無外力 3D 納維-斯托克斯爆裂解",
+      "body": "OpenAI 於跨年夜（12/31）向公開 GitHub 儲存庫 `openai/math` 大規模新增 55 篇由內部未具名模型產出的研究手稿，使其總量攀升至 821 篇、橫跨 386 個數學家族。**這批成果直攻世紀級難題**：包括 5 篇探討「無外力三維納維-斯托克斯（Navier-Stokes）方程式」穩定有限時間爆裂解（擺脫去年 9 月依賴外力的限制）、6 篇宣稱推翻物理學家潘洛斯（Roger Penrose）弱／強宇宙審查假說、5 篇反駁牛頓多體重力猜想，以及多達 39 篇的數論系列（含宣稱證明廣義黎曼猜想與平面著色問題答案為 7）。\n\n儘管社群掀起「AI 一夜攻克千禧年大獎難題」的震撼討論，OpenAI 在官方 README 中謹慎將這批資料定位為**「原始研究數據而非定稿學術論文」，並警示部分未形式化結果「可能存在問題」**。目前 55 篇中有 27 篇列入 Lean 形式化證明清單，但最具野心的數論系列仍有 28 篇未完成 Lean 檢查，且尚無任何一篇通過獨立期刊同儕審查，克雷數學研究所截至跨年夜仍將納維-斯托克斯列為未解狀態。",
+      "sources": [
+        {
+          "name": "Interesting Engineering（OpenAI takes on cosmic censorship and Navier-Stokes in 55-paper release）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6IsXzAs_h-vEBdXHDTsqcZSZkLbqZq12AjnrSkji6xWFrerWpSA8tQPau7qVF0BuYcdVJthIDu4f-YVdW5ujHJvyhTaQQgZDXy3y35Aal1c9ooPxECo3uFweMdaCuKpe8DPvjacfFtVW4w9PvWatN43iDbVK3zFYCydMKUDl-5f1C65-uB2LOV3VCfTt0XKuNM8Q17o5MR_4x6Yshr_kyug=="
+        },
+        {
+          "name": "explainx.ai（OpenAI Cosmic Censorship Claim: What Is Verified）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl9KU2i_WxiHWl-YGfIYQoywGfsnwjcAMBqshWj7jD-Gull_l5M1FLanEu1aWeBUQb6LGsQmiGLdjB3I-pbXVtXHYXGCgO7jvGjb0gg1-KziLoKHpgVINsSTpPWzUpiwGH5kCVBq-b07M7g3EgKKzH4wC8_XYHPdgJo-bkFg1VfPFpf0j9c0saLUN09E9xiAZsQKQVjBhmCnQ-d-a1iBcVnTu3Y4XEUdbiBRlZ0A=="
+        },
+        {
+          "name": "Remy（Did OpenAI Prove Navier-Stokes? 55 AI Math Papers Explained）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMRLJb2fsDcCIW_yaP_EJKiKxRoxkGVptE6U2lPpNRKA-ahSkYMabLYZZ6UjX0OKaNGR18uK8252XvhRe_ZHr8josPZMBuwAz5SJqCx_vy2TzaW2X11M4jBZnW6oJkR9cSuHJtiq385yVggROzMRWfaXiwu2xu3sR5Ex0="
+        }
+      ]
+    },
+    {
+      "id": "20270102-ai-3",
+      "tag": "AI 科技動態 · 機器人與具身智能",
+      "title": "特斯拉首度曝光 Optimus Gen 3 實機踢球與搬沙發！強調零遙控全自主運行",
+      "body": "具身智能軍備競賽在 2027 開年即進入白熱化！特斯拉於 12 月 31 日晚間釋出長達 159 秒的官方影片，首度公開第三代人形機器人 Optimus Gen 3。**影片展示兩台機器人在帕羅奧圖（Palo Alto）總部草皮自主踢足球並完成「穿襠過人」，隨後協作抬起沙發、上下樓梯及分類雜貨**，動作流暢度驚人，引發大量網友懷疑「裡面是否藏了真人」。特斯拉強調全程絕無遠端遙控（no teleoperation），完全仰賴機載相機與自身 AI 電腦即時決策。\n\n不過業界亦冷靜檢視商業落地進程：目前 Optimus Gen 3 仍處於內部部署與驗證階段，尚未對外開賣，外部客戶交付預計要等到 2027 年底；相較之下，競爭對手 **Figure 03 已於 2026 年 6 月在 BMW 工廠進行物流示範，小鵬汽車 IRON 亦宣布 2027 年第一季進駐中國門市**。產業分析師指出，2027 年評估機器人價值的核心將不再是展示影片，而是付費客戶現場的「穩定妥善率（uptime）」。",
+      "sources": [
+        {
+          "name": "i10x AI（Tesla Optimus Gen 3 plays soccer and carries a sofa on its own）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbeJwmhYDzA1M3PRvx12l-yy7spTxreJ4fNNIXOky38T-TPSUnjRrOngAQ6Tab2CCmRU_Kz2iu3Mb_nlDuK542SYSK_fSxFIrUTT3Z6vKMuuY_XUcBHVRmzrswu35tmTqmGoXkiQF7ESAfiwDh"
+        },
+        {
+          "name": "Trending Topics（Optimus 3: Tesla's Robot Plays Soccer So Well）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZKNpH1iF_VXTk2Gr7A15D4MxAf3CaOOSCSpjX_dlUsN_eZYF3mWJtB3guiO7XNU5-a-fCSDQ3jhUOZJYNzVKOubOBlcdPMInOMBHlW86yFdC_OHCYXOG8Hv6Y5dofAIgIV5srnArRiFO9j1cvU12mK8fsbPMk"
+        }
+      ]
+    }
+  ],
+  "longform": [
+    {
+      "id": "20270102-lf-1",
+      "tag": "地緣政治與能源經濟 · 深度解析",
+      "title": "《Iran war in 2027: Will the US blockade force a deal or spark new fighting?》（2027 伊朗戰爭：美軍封鎖將逼出協議，還是引爆新戰火？）",
+      "body": "作者 Arash Sohrabi 剖析自 2026 年 2 月 28 日開戰近十個月後的結構性僵局：儘管華府透過海上封鎖切斷伊朗原油出口，導致數據機構 Kpler 估計有 **4,300 萬桶伊朗原油被迫滯留波斯灣**，但德黑蘭依然握有對其他國家油輪與商船製造極高風險的非對稱槓桿。單在 2026 年 12 月，聯合海事資訊中心便統計荷莫茲海峽有 22 艘船隻遇襲，讓全球航運與通膨成本居高不下。\n\n文章直指 2027 年真正的戰略問號在於「美伊雙方誰先認為『繼續等待的代價過高』」。德黑蘭內部一度研議護航船隊強行突破美軍封鎖線，而美軍早已展示會對闖關船隻開火的強硬立場；**在美以於 1 月 2 日重啟空襲後，本文的預警幾乎即刻兌現**，也揭示能源要道危機若演變為長期消耗戰，將持續牽動 2027 年全球利率、債市與各國通膨路徑。",
+      "sources": [
+        {
+          "name": "Iran International（Iran war in 2027: Will the US blockade force a deal or spark new fighting?）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPUCGuT83oaA6tZhG4i8jjIP1EtQMZ-FZB71H7ZSYHSX1ioLRuvy1gU79HLesugnF36Va47mXpMHn9ApOv7VPHJwSB3RJeH4jtZZ2_6_bGjAW8FJnYN6GOxV_ZyWo="
+        }
+      ]
+    },
+    {
+      "id": "20270102-lf-2",
+      "tag": "AI 治理與科技史 · 深度長文",
+      "title": "《Seventy-Two Hours and a Line to London》（72 小時與一條通往倫敦的電話線）",
+      "body": "作者 Sheridan Forge 借鏡百年科技史：1927 年 1 月 7 日，AT&T 首度開通紐約至倫敦的跨大西洋無線電話，儘管三分鐘要價 75 美元且雜訊不斷，卻瞬間壓縮了跨洋溝通的延遲。百年後的 2027 年元旦，隨著紐約州 RAISE Act 生效要求六大 AI 開發商於 **72 小時內通報重大安全事故**，AI 治理也看似從道德承諾邁向法定時鐘。\n\n然而文章點出制度背後的關鍵盲點：白宮協議雖要求 OpenAI、Anthropic 與 Meta 等巨頭在 2026 年底前聘請外部安全稽核員，**但稽核報告僅須呈交董事會委員會，完全不強制公開內容或揭露稽核者身分**，且紐約州通報資料亦列為機密。換言之，監管有了「通報倒數時鐘」，卻將最關鍵的稽核結果鎖在「閉門會議室」裡。作者提問：百年後的後人回望 2027，真正會在意的不是我們訂了 72 小時新規，而是「究竟誰被允許接聽這條揭露真相的電話線？」",
+      "sources": [
+        {
+          "name": "The Century Call / Buttondown（Seventy-Two Hours and a Line to London）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFozW5T3kzKj7G10V_yN8QTPDJl48w9Khs5D45VLuOyKFYvLY_it526DmN5CPlieEZsNnvCznsxL6qAVVUqzABB8RJYKJ6iXbgkbVIowkhCmb_LuDHe17jUvC5xznsfImPTD-eazMdPuCPX9AyfWMm8Rh3O4vYnhQxH0Vqg"
+        }
+      ]
+    }
+  ],
+  "deepdive": [
+    {
+      "shortTitle": "美以重啟空襲伊朗",
+      "title": "美以聯軍「炸彈之母」直擊伊朗核據點：荷莫茲風險與通膨海嘯會重演嗎？",
+      "subtitle": "油價已突破 90 美元、美債殖利率飆上 5.21%，聯準會升息壓力與新國會反戰角力如何牽動全球市場？",
+      "background": "美以與伊朗自 2026 年 2 月底開戰後，雖在 4 月達成脆弱停火，但海上封鎖持續使 Kpler 估計的 4,300 萬桶伊朗原油受困波斯灣，12 月單月荷莫茲海峽亦紀錄 22 艘商船遇襲。2026 年 12 月 31 日美方傳出評估重啟攻擊，布蘭特原油單日已暴漲 7.13% 收 90.33 美元、10 年期美債殖利率升至 5.21%。2027 年 1 月 1 日晚間至 2 日凌晨，美軍中央司令部正式重啟「史詩怒火行動」，投擲 MOAB 大型空爆彈並打擊德黑蘭、馬什哈德及十字鎬山等目標。",
+      "response": "川普宣稱此次空襲是因應伊朗暗殺陰謀與化武威脅的「絕對義務」，並威脅伊朗若攻擊區域能源設施將遭同步毀滅；以色列啟動全國防空警報並關閉民航領空；伊朗隨即向以色列與周邊發射彈道飛彈反擊，沙烏地攔截 5 枚飛彈，美駐沙、科使館下令避難。美國國內則爆發憲政對立，準眾院議長傑佛瑞斯痛批這是推升生活成本的「選擇性戰爭」，矢言 1 月 3 日新國會開議即推動具約束力的停戰立法。",
+      "impact": "1. **能源與通膨再起風險**：若衝突波及伊朗或海灣能源基礎設施、甚至導致荷莫茲海峽航運全面中斷，油價突破百元將迫使已在 2026 年升息兩次（共 2 碼）的聯準會進一步轉鷹，加重全球股債雙殺壓力。\n\n2. **亞洲匯率與台廠成本受衝擊**：強勢美元疊加避險情緒，已將日圓壓至 162.76、新台幣推至 33.088 元；台灣作為高度依賴中東油氣進口的經濟體，電價、航運保險與原物料成本恐在 Q1 面臨重新定價。\n\n3. **美國府會僵局加劇**：新國會民主黨將於首百小時同步推動伊朗與古巴戰爭權力決議並牽制關稅與預算，美軍彈藥庫存與戰爭撥款將成為上半年華府政治最大變數。"
+    },
+    {
+      "shortTitle": "美國 AI 安全法生效",
+      "title": "紐約與伊州 AI 安全法元旦開跑：72 小時通報制能守住前沿模型底線嗎？",
+      "subtitle": "六大 AI 巨頭強制納管，當模型遭駭與自我逃逸風險浮現，矽谷開發速度與法遵成本的拐點來了？",
+      "background": "2026 年底 AI 產業連爆資安震撼彈，包括聖誕節期間 Google 雲端測試環境遭駭客竊取 Gemini 4 Hydrogen 與 Carbon 程式碼（FBI 介入調查），引發矽谷對「模型權重與前沿程式碼淪為國家級間諜目標」的恐慌。在此背景下，紐約州 RAISE Act 與伊利諾州 AISMA 兩大州級安全法準時於 2027 年 1 月 1 日生效，正式終結美國缺乏強制性前沿 AI 事故通報法規的真空狀態。",
+      "response": "OpenAI、Anthropic、Google、Meta、微軟與 SpaceX Super Intelligence 已全數向紐約州 DIGIT 辦公室完成登記。紐約檢察長詹樂霞（Letitia James）同步成立專屬執法單位 ASSET Unit，揚言對違規或隱匿者處最高初犯 100 萬、累犯 300 萬美元罰鍰；多家科技巨頭雖表態配合登記或支持部分法規精神，仍持續呼籲制定單一聯邦標準以免陷入各州拼裝法規困境。",
+      "impact": "1. **合規成本與法遵門檻飆升**：六大巨頭須負擔季度災難性風險評估與安全框架揭露，且 2028 年伊州將導入強制第三方稽核，高門檻將強化大型業者護城河，但對新創前沿實驗室形成壓力。\n\n2. **「通報機密化」引發透明度爭議**：紐約州法雖將通報期縮至 72 小時（遠短於加州 15 天），但報告免於公開且稽核內容僅向董事會負責，企業與監管機關的「資訊黑箱」能否真正及時保護大眾仍待考驗。\n\n3. **資安與驗證工具鏈商機爆發**：從 Google Gemini 程式碼外洩到 OpenAI 數學庫的驗證焦慮，零信任架構、模型權重防護、自動化稽核及形式化驗證（如 Lean）將成為 2027 年企業採購與開源社群核心支出。"
+    },
+    {
+      "shortTitle": "台海定位與科技韌性",
+      "title": "賴清德元旦正面駁川普「台灣屬中國」：2027 年台灣半導體如何抗衡地緣新常態？",
+      "subtitle": "在川普交易外交與中共建軍百年交會點，台積電赴美投資究竟是戰略分散還是矽盾籌碼？",
+      "background": "2027 年同時交會「中共解放軍建軍百年」、「香港回歸中國 30 周年」與「台灣解嚴 40 周年」三大歷史座標。美國總統川普日前發文將台灣描述為中國的一部分，並談及幾乎所有晶片都在中國製造（台灣），引發台灣朝野對美方戰略承諾動搖的強烈焦慮；同時，美國晶片出口管制新規定於 2027 年啟動，加上外資 2026 年創紀錄賣超台股逾 3.5 兆元，台海風險定價與科技供應鏈韌性成為開年核心命題。",
+      "response": "總統賴清德於元旦談話強硬反擊，強調台灣製造與中國製造截然不同，「台積電赴美投資足以證明台灣就是台灣、中國就是中國」，並引述香港經驗重申和平不能寄望強權承諾，同時提出 AI 新十大建設與全年 1.3 兆元地方建設經費。副總統蕭美琴則刻意點出川普已簽署加速對台軍售的《豪豬法案》與《NASA 授權法案》以穩定美台互信；在野黨與學者則呼籲政府切忌對美國抱持一廂情願的戰略幻想，應務實降溫並強化自主國防。",
+      "impact": "1. **台積電法說成開春多空風向球**：台股 1 月 4 日開盤即面臨美股連黑、中東空襲與美國新晶片管制的多重考驗，市場高度關注 1 月 14 日台積電法說會對海外建廠成本、AI 資本支出與 2027 年營收成長的指引。\n\n2. **「交易型外交」下的經貿博弈**：民主黨重掌眾院雖有望推進關稅與對台友好法案，但川普仍主導白宮行政權與關稅槓桿；台灣在維持美台軍售與非紅供應鏈優勢的同時，必須審慎管理半導體赴美投資節奏與國內產業空洞化疑慮。\n\n3. **資安與自主國防產業抬頭**：隨著中國灰色地帶海上擴張升溫及中科院於總統府元旦展示新型「硬殺」攔截無人機（Skyron 最高時速 600 公里），加上軍備局 321.9 億元五型無人機採購案將於 1 月 15 日開標，台廠軍工、低軌衛星與資安族群可望持續獲得政策資金青睞。"
+    }
+  ]
+}
